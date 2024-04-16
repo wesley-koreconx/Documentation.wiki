@@ -600,7 +600,9 @@ _does not have variables_
       "other_products_or_services": "string",
       "is_company_startup": "number | boolean",
       "startup_mvp": "string",
-      "profitability_milestones_description": "string" // RegCF
+
+      // RegCF
+      "profitability_milestones_description": "string"
     },
     "products": {
       "any_new_products_announced": "boolean",
@@ -708,7 +710,9 @@ _does not have variables_
     "other_products_or_services": "string",
     "is_company_startup": "number | boolean",
     "startup_mvp": "string",
-    "profitability_milestones_description": "string" // RegCF
+
+    // RegCF
+    "profitability_milestones_description": "string"
   },
   "products": {
     "any_new_products_announced": "boolean",
@@ -1230,6 +1234,12 @@ _does not have variables_
       "change_management_plans": "string",
       "has_employment_agreements_with_significant_employees": "boolean",
       "any_employment_agreements": "boolean",
+
+      // RegCF
+      "management_change_plans": "boolean",
+      "total_employees": "string",
+      "part_time_employees": "string",
+      "full_time_employees": "string"
     },
     "plans": {
       "people_compensation": [
@@ -1568,7 +1578,7 @@ _does not have variables_
       "previous_document_amendments": "boolean",
       "debt_securities_issued": "string",
       "equity_incentive_plan": "string",
-      "previous_securities_issued_under_Reg_CF": "boolean"
+      "previous_Reg_CF_securities_issued": "boolean"
     }
   }
 }
@@ -1632,7 +1642,14 @@ _does not have variables_
     "amendment_approved_by_all": "boolean",
     "equity_incentive_plan_in_place": "boolean",
     "compensate_with_equity": "boolean",
-    "held_regular_meetings": "boolean"
+    "held_regular_meetings": "boolean",
+
+    // RegCF
+    "prior_equity_issuances_documented": "string",
+    "previous_document_amendments": "boolean",
+    "debt_securities_issued": "string",
+    "equity_incentive_plan": "string",
+    "previous_Reg_CF_securities_issued": "boolean"
   }
 }
 ```
@@ -1741,14 +1758,19 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                | **Upload String**                | **Observations** | **Regulation** |
-| ------------------------------------------------------------------------ | -------------------------------- | ---------------- | -------------- |
-| Company capitalization table (a summary table will appear in the report) | `coo.capitalization_table`       | -                | **RegA+**      |
-| Terms of all other classes of outstanding securities                     | `coo.terms_classes`              | -                | **RegA+**      |
-| Sample of all company securities currently outstanding                   | `coo.sample_company_securities`  | -                | **RegA+**      |
-| Employee equity incentive plan agreement                                 | `coo.employee_plan`              | -                | **RegA+**      |
-| Past purchase agreements and sales material for securities               | `coo.past_purschases_agreements` | -                | **RegA+**      |
-| Shareholders' agreements or voting trust arrangements, if any            | `coo.shareholders_agreements`    | -                | **RegA+**      |
+| **Label**                                                                                                                                                      | **Upload String**                 | **Observations** | **Regulation**          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- | ---------------- | ----------------------- |
+| Company capitalization table (a summary table will appear in the report)                                                                                       | `coo.capitalization_table`        | -                | **RegA+** and **RegCF** |
+| Terms of all other classes of outstanding securities                                                                                                           | `coo.terms_classes`               | -                | **RegA+**               |
+| Sample of all company securities currently outstanding                                                                                                         | `coo.sample_company_securities`   | -                | **RegA+**               |
+| Employee equity incentive plan agreement                                                                                                                       | `coo.employee_plan`               | -                | **RegA+**               |
+| Past purchase agreements and sales material for securities                                                                                                     | `coo.past_purschases_agreements`  | -                | **RegA+**               |
+| Shareholders' agreements or voting trust arrangements, if any                                                                                                  | `coo.shareholders_agreements`     | -                | **RegA+**               |
+| Please provide company share register or ledger, if have any in physical (paper) form                                                                          | `coo.physical_share_ledger`       | -                | **RegCF**               |
+| Summary of prior capital raising (including securities, loans, grants, gifts, etc.) and any intermediaries used in any prior securities offering               | `coo.capital_raising_summary`     | -                | **RegCF**               |
+| Any and all Investors’ Rights Agreement(s), Voting Agreement(s), Right of First Refusal Agreement(s) and Subscription/Purchase Agreements from prior offerings | `coo.investors_rights_agreements` | -                | **RegCF**               |
+| Any and all equity incentive plan(s)                                                                                                                           | `coo.equity_incentive_plans`      | -                | **RegCF**               |
+| Any and all third-party valuation(s) (e.g., 409A Valuation)                                                                                                    | `coo.third_party_valuations`      | -                | **RegCF**               |
 
 </details>
 
