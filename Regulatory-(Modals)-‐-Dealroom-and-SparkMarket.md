@@ -52,7 +52,7 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 
 # Legal Section (Section)
 
-![regulatory-legal-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/9b0c3995-b9ed-491d-80de-a595096a41a0)
+![regulatory-legal-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/76f61e5c-f818-4e55-ab3a-6a2f97d98afb)
 
 ## Company Information (Modal)
 
@@ -224,10 +224,10 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 <summary>Labels and Variables</summary>
 
 **Legal Section > Company Information > Details**
-![legal-section--company-information--details--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/f8159f96-eed8-4784-9535-b97746950ab3)
+![legal-section--company-information--details--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/91a9de5d-4096-41ad-9168-b853281ec20a)
 
 **Transfer Agent > Company Information > Details**
-![transfer-agent-section--company-information--details--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/2e0acc11-9253-4d69-8999-723633edd041)
+![legal-section--company-information--documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/d0b1ff78-b36c-4b65-aea0-0e04d9072772)
 
 | **Label**                                                                                     | **Variable**                       | **Observations**                                           | **Regulation** |
 | --------------------------------------------------------------------------------------------- | ---------------------------------- | ---------------------------------------------------------- | -------------- |
@@ -336,7 +336,7 @@ _does not have uploads_
 
 **Legal Section > Company Information > Social Media**
 
-![legal-section--company-information--social-media--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/2f85fca9-9484-4f89-a195-8828519ab5a0)
+![legal-section--company-information--social-media--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/3d9268da-7e30-47d8-bdb9-0ccf6b547f12)
 
 | **Label**   | **Variable**       | **Observations** | **Regulation** |
 | ----------- | ------------------ | ---------------- | -------------- |
@@ -420,7 +420,7 @@ _does not have uploads_
 
 **Legal Section > Company Information > Operation**
 
-![legal-section--company-information--operation--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/7fae7cd9-ab2d-4d07-8c96-98a407ae523f)
+![legal-section--company-information--operation--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/71ff93f9-23b7-4203-a6ca-cdbd2ff20455)
 
 | **Label**                                                                                                 | **Variable**                                   | **Observations**                                          | **Regulation** |
 | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | --------------------------------------------------------- | -------------- |
@@ -497,7 +497,7 @@ _does not have uploads_
 
 **Legal Section > Company Information > CapTable Overview**
 
-![legal-section--company-information--captable-overview--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/f5e465d6-64cd-4977-98ea-8b288cb77ff0)
+![legal-section--company-information--captable-overview--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/75de4fe8-269c-4bf9-8e99-6d4719eb187b)
 
 | **Label**                  | **Variable**            | **Observations** | **Regulation** |
 | -------------------------- | ----------------------- | ---------------- | -------------- |
@@ -796,7 +796,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Business**
-![legal-section--business-and-operation--business--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/5bf87173-e66e-4587-b418-1575fc25f7af)
+![legal-section--business-and-operation--business--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/ca0eee38-972c-46ec-b69b-e6e1a06b7412)
 
 | **Label**                                                                                             | **Variable**                           | **Observations**                                  | **Regulation** |
 | ----------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------------------------------- | -------------- |
@@ -831,7 +831,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Products**
-![legal-section--business-and-operation--products-rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/36c85453-4c1a-4390-9217-d90c22f9db81)
+![legal-section--business-and-operation--products-rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/c1d75328-1282-40cb-b05c-201c5baa7bcf)
 
 | **Label**                                                                         | **Variable**                             | **Observations**                         | **Regulation** |
 | --------------------------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------- | -------------- |
@@ -861,7 +861,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Market**
-![legal-section--business-and-operation--market-rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/fb10f303-e824-4869-94cc-debe788088b7)
+![legal-section--business-and-operation--market-rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/ce0cc243-a78d-4e98-aacd-a948b4f9fe99)
 
 | **Label**                                                                                                   | **Variable**                                 | **Observations**                                                   | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ------------------------------------------------------------------ | -------------- |
@@ -907,7 +907,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Operation**
-![legal-section--business-and-operation--operation-rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/73febd44-d5da-4b28-8f9b-bf5a3a1a8014)
+![legal-section--business-and-operation--operation-rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/2f92a548-f941-49cf-a5b1-37093b451e83)
 
 | **Label**                                                                                                                                                                                             | **Variable**                                  | **Observations**                      | **Regulation**          |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------- | ----------------------- |
@@ -951,7 +951,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Documents 1**
-![legal-section--business-and-operation--documents-1-rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/da3add81-d71e-42d6-8825-d17fa958f4cd)
+![legal-section--business-and-operation--documents-1-rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/a52fafe7-c5f4-467a-92d0-995b6d36f209)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -986,7 +986,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business and Operation > Documents 2**
-![legal-section--business-and-operation--documents-2-rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/5a460977-9a76-4471-af93-78a35925a3cd)
+![legal-section--business-and-operation--documents-2-rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/e92aafb3-acf8-4846-8db1-8fa4a58f22ad)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -1321,7 +1321,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Categories**
-![legal-section--people-behind-the-company--categories--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/c2c18af6-8d81-4a18-9e08-d96842637990)
+![legal-section--people-behind-the-company--categories--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/9bb2bc0a-a04c-4069-a47d-22e70d68bc86)
 
 | **Label**                                                                                                                    | **Variable**                                 | **Observations**             | **Regulation** |
 | ---------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | ---------------------------- | -------------- |
@@ -1348,7 +1348,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Employees**
-![legal-section--people-behind-the-company--employees--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/701fabe3-1279-4db3-8d4f-29e27bef83ce)
+![legal-section--people-behind-the-company--employees--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/69a03606-7eab-4676-88d9-8c4b3d58a256)
 
 | **Label**                                                                                                                                                                                                                | **Variable**                                           | **Observations**                         | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------ | ---------------------------------------- | -------------- |
@@ -1375,7 +1375,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Plans**
-![legal-section--people-behind-the-company--plans--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/ec9feafa-7d4d-4b16-8428-a7eeda0b13e1)
+![legal-section--people-behind-the-company--plans--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/4a9f823a-4f5b-470b-a6be-acf7e714d27e)
 
 | **Label**                                                                                                                            | **Variable**                         | **Observations**                        | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ | --------------------------------------- | -------------- |
@@ -1403,7 +1403,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Education**
-![legal-section--people-behind-the-company--education--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/944e93c7-b4c7-41b9-8b48-b07a1e110710)
+![legal-section--people-behind-the-company--education--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/63a3e4b7-35a3-4f63-a6c7-35a89aed5661)
 
 | **Label**                                                                                                                                                                                                                                         | **Variable**                       | **Observations**                              | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- | --------------------------------------------- | -------------- |
@@ -1426,7 +1426,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Short Bios**
-![legal-section--people-behind-the-company--short-bio--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/e4804c6a-8d5a-4bf1-8574-77dc09d43d51)
+![legal-section--people-behind-the-company--short-bio--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/02375352-f9cf-4929-a264-9baa6cb89da3)
 
 | **Label**                                                                                                                                                                                              | **Variable**                                       | **Observations**                                              | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------- | ------------------------------------------------------------- | -------------- |
@@ -1453,7 +1453,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Additional**
-![legal-section--people-behind-the-company--additional--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/7bec12c5-b47a-418c-b6e7-e4b1c161c641)
+![legal-section--people-behind-the-company--additional--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/b135837f-538e-4149-bd2d-d6e5c9009722)
 
 | **Label**                                                                                                       | **Variable**         | **Observations**       | **Regulation** |
 | --------------------------------------------------------------------------------------------------------------- | -------------------- | ---------------------- | -------------- |
@@ -1475,7 +1475,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > People Behind the Company > Documents**
-![legal-section--people-behind-the-company--documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/8ebb4c33-461d-4691-a282-c5727724ee3e)
+![legal-section--people-behind-the-company--documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/1eacefdb-4eff-4547-9d01-ff0536955466)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -1642,7 +1642,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 <summary>Labels and Variables</summary>
 
 **Legal Section > Company Ownership and Organization > Beneficial Ownership**
-![legal-section--company-ownership-and-organization--beneficial-ownership--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/c29f1545-7f8f-4d2a-8e32-48054984e055)
+![legal-section--company-ownership-and-organization--beneficial-ownership--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/0700f697-7e0d-4b1b-9213-b19c615872b5)
 
 | **Label**                                                                                                                 | **Variable**                 | **Observations**             | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ---------------------------- | -------------- |
@@ -1664,7 +1664,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Company Ownership and Organization > Outstanding Securities**
-![legal-section--company-ownership-and-organization--outstanding-securities--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/bffea917-36c7-4086-ab4a-60a69d520430)
+![legal-section--company-ownership-and-organization--outstanding-securities--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/24b976c6-7094-4c3d-ad0b-f0dc01673256)
 
 | **Label**                                                               | **Variable** | **Observations** | **Regulation** |
 | ----------------------------------------------------------------------- | ------------ | ---------------- | -------------- |
@@ -1685,7 +1685,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Company Ownership and Organization > Additional**
-![legal-section--company-ownership-and-organization--additional--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/3019aaed-3266-4717-85a5-aab3023ca19b)
+![legal-section--company-ownership-and-organization--additional--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/f955322e-8b5a-4123-8d4a-5c1eee7b4507)
 
 | **Label**                                                                                                                                                                                                                                                                                       | **Variable**                          | **Observations**       | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- | ---------------------- | -------------- |
@@ -1720,7 +1720,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Company Ownership and Organization > Documents**
-![legal-section--company-ownership-and-organization--documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/286404ef-23d0-4a0d-ad5f-e15b962b3e9b)
+![legal-section--company-ownership-and-organization--documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/09e2cf2d-4788-4fef-b443-f7d2ad271bb2)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2010,7 +2010,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Shares**
-![legal-section--current-offering--shares--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/0a16c830-1dcf-4379-a036-7fcb0e0a15af)
+![legal-section--current-offering--shares--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/76b1ba0d-83fa-464d-a1d1-5424e742e533)
 
 | **Label**                                                                                                                                                            | **Variable**                        | **Observations**                                                                                                                                            | **Regulation** |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
@@ -2049,7 +2049,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Proceeds**
-![legal-section--current-offering--proceeds--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/b2311c4f-2982-4e97-81f6-0f27c930fb2e)
+![legal-section--current-offering--proceeds--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/42e4190a-2215-4567-a298-fe5b14f25fd3)
 
 | **Label**                                                                                                                                                                                                                                 | **Variable**                                    | **Observations**                                                                  | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------- | -------------- |
@@ -2078,7 +2078,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Costs**
-![legal-section--current-offering--costs--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/684b277e-a2e9-4acd-ac3f-2dc332629dc6)
+![legal-section--current-offering--costs--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/77a19e3f-4178-468f-a39b-636ad27bba65)
 
 | **Label**                                                                                                                                                                                              | **Variable**                         | **Observations**                           | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------ | ------------------------------------------ | -------------- |
@@ -2115,7 +2115,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Details**
-![legal-section--current-offering--details--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/7dcd64da-72df-4dd3-b8a1-1cd188fbaeda)
+![legal-section--current-offering--details--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/fcf57a8f-ac98-4933-885f-24f35801b965)
 
 | **Label**                                                                                                                                                                                      | **Variable**                              | **Observations**                                     | **Regulation** |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------------------------------------------- | -------------- |
@@ -2150,7 +2150,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Documents 1**
-![legal-section--current-offering--documents-1--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/4f0a569a-e410-4309-9490-3912362fb7cb)
+![legal-section--current-offering--documents-1--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/f3efbb6f-484b-4819-a292-33a84d6263da)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2175,7 +2175,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Current Offering > Documents 2**
-![legal-section--current-offering--documents-2--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/1ba9dd23-bb55-4002-82eb-3e347cd8ae35)
+![legal-section--current-offering--documents-2--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/5c820abb-d46c-4be2-91e1-cc17801cdcb7)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2370,7 +2370,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Financial Information > CPA**
-![legal-section--financial-information--cpa--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/280a5277-df44-4e7b-ace5-d3b3310a90c7)
+![legal-section--financial-information--cpa--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/dd321b5b-1fce-4463-8f20-587dd1c4ddbb)
 
 | **Label**                                                                                                                                                     | **Variable**                                                                                 | **Observations**                                        | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------- | -------------- |
@@ -2411,7 +2411,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Financial Information > Profits**
-![legal-section--financial-information--profits--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/0c187c84-3a3e-4beb-9eae-0a1990b4f571)
+![legal-section--financial-information--profits--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/9924a597-b42f-47b7-9829-9a00463df27b)
 
 | **Label**                                                                                                               | **Variable**                                   | **Observations**          | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------- | -------------- |
@@ -2442,7 +2442,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Financial Information > Bank / Lender**
-![legal-section--financial-information--bank-lender--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/5419230b-5c5e-4fba-87b4-33d3ce3fb458)
+![legal-section--financial-information--bank-lender--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/0d16f531-8100-4f91-92db-cce5db101188)
 
 | **Label**                                                                                                        | **Variable**                              | **Observations**                   | **Regulation** |
 | ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------------------------- | -------------- |
@@ -2476,7 +2476,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Financial Information > Documents 1**
-![legal-section--financial-information--documents-1--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/d032cf07-a627-4138-9d8f-ca2cea1d683b)
+![legal-section--financial-information--documents-1--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/1fef6f1c-bd70-4c00-bae6-f710bb1868bf)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2501,7 +2501,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Financial Information > Documents 2**
-![legal-section--financial-information--documents-2--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/2ee45dda-a3ef-4b32-abdd-ffe6df698d4e)
+![legal-section--financial-information--documents-2--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/a26dd158-9910-4019-9dd4-ab6326781adc)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2587,7 +2587,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Intellectual Property > Details**
-![legal-section--intellectual-property--details--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/ff8f69cb-c273-4ac2-92ba-11a4abdf2a23)
+![legal-section--intellectual-property--details--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/a9ad2ad0-2e5c-4b16-a92c-1294e1190a4c)
 
 | **Label**                                                                                                                | **Variable**                                                  | **Observations**                               | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- | ---------------------------------------------- | -------------- |
@@ -2614,7 +2614,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Intellectual Property > Documents**
-![legal-section--intellectual-property--documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/930596c9-e442-49ab-b2d2-9fcb61174cd5)
+![legal-section--intellectual-property--documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/66e5db68-5889-4d83-b773-ed6d8b3b4abb)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2722,7 +2722,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business Risk > Market**
-![legal-section--business-risks--market--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/1a48bd90-4987-4ed4-bb8e-fd9701eeaa2f)
+![legal-section--business-risks--market--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/9998ef60-cedf-4b1c-b2f5-5e63844e6505)
 
 | **Label**                                                                                                                                                                                                    | **Variable**                           | **Observations**       | **Regulation** |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- | ---------------------- | -------------- |
@@ -2751,7 +2751,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business Risk > Company**
-![legal-section--business-risks--company--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/da6ab5fb-831d-47b9-9e5a-554d290dffff)
+![legal-section--business-risks--company--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/4cde5835-4abd-4773-89f8-741b5d764503)
 
 | **Label**                                                                                                                                                                                           | **Variable**                                    | **Observations**       | **Regulation** |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | ---------------------- | -------------- |
@@ -2781,7 +2781,7 @@ _does not have uploads_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Business Risk > Documents**
-![legal-section--business-risks--documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/6741ed66-2df4-407b-9b85-9d475a0db7ea)
+![legal-section--business-risks--documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/41e4e22e-22b5-4de3-b901-57000b9e21c1)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -2860,7 +2860,7 @@ _does not have variables_
 <summary>Labels and Variables</summary>
 
 **Legal Section > Marketing / Additional Checks > General**
-![legal-section--marketing-and-additional-checks--general--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/b902bc9f-f2d1-4ce5-a2c7-1010faa6a97b)
+![legal-section--marketing-and-additional-checks--general--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/4d62e764-6bc5-4bf2-9fed-56d55828b11a)
 
 | **Label**                                                                                                                                                                                                                                       | **Variable**                                      | **Observations**                                         | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------- | -------------- |
@@ -2887,7 +2887,7 @@ _does not have variables_
 
 # Payment Processing Requirements (Section) !!NOT INTEGRATED YET!!
 
-![payment-processing-requirements-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/c2a93968-d29a-4f06-ab4b-45130870e77b)
+![payment-processing-requirements-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/5906042b-3ab2-4faa-8e3f-d3d161da8161)
 
 Same request used in [Upload Files (Endpoint)](#upload-files-endpoint)
 
@@ -2914,7 +2914,7 @@ _does not have variables_
 
 # Transfer Agent Section (Section)
 
-![regulatory-transfer-agent-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/66ac0fc7-fe8a-4b92-8d4f-4a198378f7cc)
+![regulatory-transfer-agent-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/573d30ec-d485-4eee-9dde-177c977ab730)
 
 ## Company Information (Modal)
 
@@ -3259,7 +3259,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 
 **Transfer Agent Section > Offering Details > Details**
 
-![transfer-agent-section--offering-details--details--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/b7edcb66-e28f-4292-b3d3-a1f4ec2ea0f5)
+![transfer-agent-section--offering-details--details--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/669d2d64-1198-4b12-aa0a-de2fda0f3771)
 
 | **Label**                                   | **Variable**                  | **Observations**                                                                                                       | **Regulation** |
 | ------------------------------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------- | -------------- |
@@ -3358,7 +3358,7 @@ OPTIONS:
 
 **Transfer Agent Section > Offering Details > Bonus and Perks**
 
-![transfer-agent-section--offering-details--bonus-and-perks--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/185d3d30-0ed1-4f72-bbb0-62c63afd5002)
+![transfer-agent-section--offering-details--bonus-and-perks--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/4874be8c-0edf-42dd-9793-ce56f500eacf)
 
 | **Label**                                          | **Variable**          | **Observations**                                                                                                                                                                | **Regulation** |
 | -------------------------------------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
@@ -3390,9 +3390,9 @@ _does not have uploads_
 
 **Transfer Agent Section > Offering Details > Payment Option**
 
-![transfer-agent-section--offering-details--payment-options--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/bc6da539-2516-4141-81a2-c8bfa1a723f2)
+![transfer-agent-section--offering-details--payment-options--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/bbb44553-29d5-43b0-a964-4f37821da408)
 
-![transfer-agent-section--offering-details--payment-options--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/65fbba6a-a4f8-4835-ae92-5acd7ccac2f7)
+![transfer-agent-section--offering-details--payment-options--rega2](https://github.com/wesley-koreconx/Documentation/assets/113906987/b49607cb-22b8-419f-b609-707e5ef02142)
 
 | **Label**                                                                                                                                           | **Variable**                                | **Observations**                                           | **Regulation** |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------- | -------------- |
@@ -3581,7 +3581,7 @@ OPTIONS:
 <summary>Labels and Variables</summary>
 
 **Transfer Agent Section > Historical, CapTable**
-![transfer-agent-section--historical-captable--general--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/ff8ada9c-1a56-4280-bf5f-f0e55a05ae3d)
+![transfer-agent-section--historical-captable--general--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/8398f22e-70f5-4d0e-b2ba-00a1e8b8ad00)
 
 | **Label**                                                 | **Variable**               | **Observations**            | **Regulation** |
 | --------------------------------------------------------- | -------------------------- | --------------------------- | -------------- |
@@ -3639,7 +3639,7 @@ _does not have uploads_
 
 # Auditor Section (Section)
 
-![regulatory-auditor-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/a2178e7d-be5e-43bb-8190-919503964e19)
+![regulatory-auditor-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/89af0202-8838-45e3-9dde-31b368f0f8e3)
 
 ## Company Information (Modal) !!NOT INTEGRATED YET!!
 
@@ -3852,7 +3852,7 @@ Same request used in [Financial Information](#financial-information-modal) from 
 <summary>Labels and Variables</summary>
 
 **Broker-Dealer Section > Financial**
-![auditor-section--financial--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/3acee32a-cc9a-43d1-b99c-4d8e3272d9c5)
+![auditor-section--financial--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/09d94739-a807-4e94-897e-ba007a64de83)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -3872,7 +3872,7 @@ _does not have uploads_
 
 # Broker-Dealer Section (Section)
 
-![regulatory-broker-dealer-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/e5b1602b-cdf2-41dc-b7fa-03e06594172d)
+![regulatory-broker-dealer-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/48c12062-44b6-475b-8115-8c405d72a0cb)
 
 ## Company Information (Modal) !!NOT INTEGRATED YET!!
 
@@ -4037,7 +4037,7 @@ Same request used in [Financial Information](#financial-information-modal) from 
 <summary>Labels and Variables</summary>
 
 **Broker-Dealer Section > Financial**
-![broker-dealer-section--financial--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/a90a3de1-d3c1-4218-8f05-3170fb18c7e4)
+![broker-dealer-section--financial--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/65e3df09-89ce-4c4e-b8ea-039efdc5a0aa)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4057,7 +4057,7 @@ _does not have uploads_
 
 # Documents (Section)
 
-![documents-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/cfc4be04-83d8-407f-8d20-fb91ae9c7bad)
+![documents-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/c69b2ad1-63f2-4364-8a40-1a2aa2e3d357)
 
 ## Regulatory Documents
 
@@ -4069,10 +4069,10 @@ Same request used in [Upload Files (Endpoint)](#upload-files-endpoint)
 **Documents > Regulatory Documents**
 
 RegA+:
-![documents-section--regulatory-documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/924801ac-1b91-43e5-b642-d58bf4add7cf)
+![documents-section--regulatory-documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/50c93942-bfa0-43db-bd22-bbdd4e7a26e3)
 
 RegCF:
-![documents-section--regulatory-documents--regcf](https://github.com/koreconx/app.koreconx.com/assets/113906987/d63f1ca8-d52d-476e-b4d2-628a4012b833)
+![documents-section--regulatory-documents--regcf](https://github.com/wesley-koreconx/Documentation/assets/113906987/3e3ea4f8-375d-4e6d-9b88-5ad0fa450a69)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4101,10 +4101,10 @@ Same request used in [Upload Files (Endpoint)](#upload-files-endpoint)
 **Documents > Offering Documents**
 
 RegA+:
-![documents-section--offering-documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/702509cd-7372-4743-9bbb-d12fa085ab82)
+![documents-section--offering-documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/ee51a0c4-d12a-4088-8bd4-8fbcb6409f7d)
 
 RegCF:
-![documents-section--offering-documents--regcf](https://github.com/koreconx/app.koreconx.com/assets/113906987/31a05209-6708-4aa6-904b-186a755a3b7a)
+![documents-section--offering-documents--regcf](https://github.com/wesley-koreconx/Documentation/assets/113906987/7a10464b-a09c-465c-a088-bca3aa19397b)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4138,10 +4138,10 @@ Same request used in [Upload Files (Endpoint)](#upload-files-endpoint)
 **Documents > Business Documents**
 
 RegA+:
-![documents-section--business-documents--rega](https://github.com/koreconx/app.koreconx.com/assets/113906987/d45d5919-a84b-411f-b331-c22840db04a0)
+![documents-section--business-documents--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/f0f05334-4d34-4a11-9f10-8f2f212f34b3)
 
 RegCF:
-![documents-section--business-documents--regcf](https://github.com/koreconx/app.koreconx.com/assets/113906987/8999afe4-16a5-4afd-bccd-19dddef49382)
+![documents-section--business-documents--regcf](https://github.com/wesley-koreconx/Documentation/assets/113906987/8ca0c9b4-2e43-4a20-953d-1f66b9a53dff)
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4165,7 +4165,7 @@ _does not have uploads_
 
 # SEC Fillings (Section) !!NOT INTEGRATED YET!!
 
-![sec-filings-section](https://github.com/koreconx/app.koreconx.com/assets/113906987/5a37f317-a985-4fd1-a9e9-3ced1e2cbe3c)
+![sec-filings-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/d1165cde-8ac3-44cf-b89f-cc42fdfb572a)
 
 <details open>
 <summary>Request and Response (Integration API)</summary>
