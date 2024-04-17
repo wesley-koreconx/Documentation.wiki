@@ -1838,6 +1838,9 @@ _does not have variables_
       ],
       "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
 
+      // "offering_convertible_debt": "boolean" // REMOVED FROM LAYOUT
+      // "conversion_to_equity_terms": "string" // REMOVED FROM LAYOUT
+
       // RegCF
       "concurrent_raising": "boolean",
       "concurrent_raising_terms": "boolean",
@@ -1976,6 +1979,9 @@ _does not have variables_
       },
     ],
     "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
+
+    // "offering_convertible_debt": "boolean" // REMOVED FROM LAYOUT
+    // "conversion_to_equity_terms": "string" // REMOVED FROM LAYOUT
 
     // RegCF
     "concurrent_raising": "boolean",
