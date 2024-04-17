@@ -1805,7 +1805,7 @@ _does not have variables_
         "phone_number": "string",
       } | "null",
       "label_securities_trading ": "boolean",
-      "offering_raise_amount": "string | number",
+      "offering_raise_amount": "number",
       "raising_method_intent": "string",
       "share_sales_info": "string",
       "selling_shareholders_info": "string",
@@ -1837,17 +1837,25 @@ _does not have variables_
         },
       ],
       "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
-      "offering_convertible_debt": "boolean",
-      "conversion_to_equity_terms": "string | null", // will be null when: "offering_convertible_debt" (RegA+) or "different_terms_in_concurrent_raising" (RegCF) is "false"
 
-      "is_concurrent_capital_raising": "boolean", //
-      "different_terms_in_concurrent_raising": "boolean",
-      "accept_oversubsriptions": "boolean",
-      "amount_limit": "string",
-      "broker_or_platform_chosen": "boolean",
-      "chosen_broker_or_platform": "string",
-      "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
-      "bd_receiving_shares": "boolean",
+      // RegCF
+      "concurrent_raising": "boolean",
+      "concurrent_raising_terms": "boolean",
+      "conversion_terms": "string",
+      "accept_oversubscriptions": "boolean",
+      "oversubscription_limit": "string",
+      "broker_portal_payment": "boolean",
+      "broker_portal_shares": "boolean",
+      // *** rename this variables in Dealroom ***
+      // "is_concurrent_capital_raising": "boolean", //
+      // "different_terms_in_concurrent_raising": "boolean",
+      // "accept_oversubsriptions": "boolean",
+      // "amount_limit": "string",
+      // "broker_or_platform_chosen": "boolean",
+      // "chosen_broker_or_platform": "string",
+      // "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
+      // "bd_receiving_shares": "boolean",
+      // *** rename this variables in Dealroom ***
     },
     "proceeds": {
       "securities_pricing_or_interest_rate": "string",
@@ -1933,7 +1941,7 @@ _does not have variables_
       "phone_number": "string",
     } | "null",
     "label_securities_trading ": "boolean",
-    "offering_raise_amount": "string | number",
+    "offering_raise_amount": "number",
     "raising_method_intent": "string",
     "share_sales_info": "string",
     "selling_shareholders_info": "string",
@@ -1963,17 +1971,25 @@ _does not have variables_
       },
     ],
     "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
-    "offering_convertible_debt": "boolean",
-    "conversion_to_equity_terms": "string | null", // will be null when: "offering_convertible_debt" (RegA+) or "different_terms_in_concurrent_raising" (RegCF) is "false"
 
-    "is_concurrent_capital_raising": "boolean", //
-    "different_terms_in_concurrent_raising": "boolean",
-    "accept_oversubsriptions": "boolean",
-    "amount_limit": "string",
-    "broker_or_platform_chosen": "boolean",
-    "chosen_broker_or_platform": "string",
-    "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
-    "bd_receiving_shares": "boolean",
+    // RegCF
+    "concurrent_raising": "boolean",
+    "concurrent_raising_terms": "boolean",
+    "conversion_terms": "string",
+    "accept_oversubscriptions": "boolean",
+    "oversubscription_limit": "string",
+    "broker_portal_payment": "boolean",
+    "broker_portal_shares": "boolean",
+    // *** rename this variables in Dealroom ***
+    // "is_concurrent_capital_raising": "boolean", //
+    // "different_terms_in_concurrent_raising": "boolean",
+    // "accept_oversubsriptions": "boolean",
+    // "amount_limit": "string",
+    // "broker_or_platform_chosen": "boolean",
+    // "chosen_broker_or_platform": "string",
+    // "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
+    // "bd_receiving_shares": "boolean",
+    // *** rename this variables in Dealroom ***
   },
   "proceeds": {
     "securities_pricing_or_interest_rate": "string",
@@ -2046,34 +2062,40 @@ _does not have variables_
 **Legal Section > Current Offering > Shares**
 ![legal-section--current-offering--shares--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/76b1ba0d-83fa-464d-a1d1-5424e742e533)
 
-| **Label**                                                                                                                                                            | **Variable**                        | **Observations**                                                                                                                                            | **Regulation** |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| Will you be engaging a Broker-Dealer to assist with the placement of securities in this offering? If yes, please provide contact information for that Broker-Dealer. | `engaging_broker_dealer`            | Options: `Yes` or `No`                                                                                                                                      | **RegA+**      |
-| If you do not intend to use a Broker-Dealer, are you prepared to register as an issuer-dealer in any state that requires such registration?                          | `intent_to_register`                | If `engaging_broker_dealer` is false                                                                                                                        | **RegA+**      |
-| Broker-Dealer Company Name                                                                                                                                           | `broker_dealer.company_name`        | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+**      |
-| First Name                                                                                                                                                           | `broker_dealer.first_name`          | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+**      |
-| Last Name                                                                                                                                                            | `broker_dealer.last_name`           | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+**      |
-| Email Address                                                                                                                                                        | `broker_dealer.email`               | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+**      |
-| Phone Number                                                                                                                                                         | `broker_dealer.phone_number`        | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+**      |
-| Do you intend to have the securities traded on a national securities exchange following your offering or be quoted over the counter?                                 | `label_securities_trading`          | Options:`Yes`or`No`                                                                                                                                         | **RegA+**      |
-| How much do you intend to raise in your offering?                                                                                                                    | `offering_raise_amount`             | -                                                                                                                                                           | **RegA+**      |
-| Do you intend to raise it all online, or will you be raising some of it offline?                                                                                     | `raising_method_intent`             | -                                                                                                                                                           | **RegA+**      |
-| If both the company and existing shareholders are selling shares, give the amounts of shares that will be sold by each                                               | `share_sales_info`                  | -                                                                                                                                                           | **RegA+**      |
-| Identify any selling shareholders and give the amount of shares s/he will own before and after the Offering                                                          | `selling_shareholders_info`         | -                                                                                                                                                           | **RegA+**      |
-| Is the company offering Perks to investors? If yes describe what the perks are and tiers if any:                                                                     | `offering_perks_radio`              | Options: `Yes` or `No`                                                                                                                                      | **RegA+**      |
-| Tiers cards:                                                                                                                                                         | `investor_perk_tiers`               | If `offering_perks_radio` is true                                                                                                                           | **RegA+**      |
-| How long do you intend to keep the offer open?                                                                                                                       | `offer_open_duration`               | -                                                                                                                                                           | **RegA+**      |
-| Has your board of directors and shareholders authorized the current offering?                                                                                        | `authorized_current_offering_radio` | Options: `Yes` or `No`                                                                                                                                      | **RegA+**      |
-| What type of securities are you offering?                                                                                                                            | `securities_offering_type`          | Checkbox options: `Common`, `Preferred`, `Franctional`, `Security Token`, `Digital Securities`, `NFT`, `Stable Coin`,`Straight Debt` or `Convertible Debt ` | **RegA+**      |
-| As you are offering convertible debt, what are the terms of the conversion to equity or ownership status?                                                            | `equity_terms_conversion`           | If `securities_offering_type`is`Convertible Debt`                                                                                                           | **RegA+**      |
-| Are you offering convertible debt?                                                                                                                                   | `offering_convertible_debt`         | Options: `Yes` or `No`                                                                                                                                      | **RegA+**      |
-| What are the terms of the conversion to equity or ownership status?                                                                                                  | `conversion_to_equity_terms`        | If `offering_convertible_debt` is true                                                                                                                      | **RegA+**      |
+| **Label**                                                                                                                                                            | **Variable**                        | **Observations**                                                                                                                                            | **Regulation**          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| Will you be engaging a Broker-Dealer to assist with the placement of securities in this offering? If yes, please provide contact information for that Broker-Dealer. | `engaging_broker_dealer`            | Options: `Yes` or `No`                                                                                                                                      | **RegA+** and **RegCF** |
+| If you do not intend to use a Broker-Dealer, are you prepared to register as an issuer-dealer in any state that requires such registration?                          | `intent_to_register`                | If `engaging_broker_dealer` is false                                                                                                                        | **RegA+**               |
+| Broker-Dealer Company Name                                                                                                                                           | `broker_dealer.company_name`        | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+** and **RegCF** |
+| First Name                                                                                                                                                           | `broker_dealer.first_name`          | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+** and **RegCF** |
+| Last Name                                                                                                                                                            | `broker_dealer.last_name`           | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+** and **RegCF** |
+| Email Address                                                                                                                                                        | `broker_dealer.email`               | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+** and **RegCF** |
+| Phone Number                                                                                                                                                         | `broker_dealer.phone_number`        | If `engaging_broker_dealer` is true                                                                                                                         | **RegA+** and **RegCF** |
+| Do you intend to have the securities traded on a national securities exchange following your offering or be quoted over the counter?                                 | `label_securities_trading`          | Options:`Yes`or`No`                                                                                                                                         | **RegA+**               |
+| How much do you intend to raise in your offering?                                                                                                                    | `offering_raise_amount`             | -                                                                                                                                                           | **RegA+** and **RegCF** |
+| Do you intend to raise it all online, or will you be raising some of it offline?                                                                                     | `raising_method_intent`             | -                                                                                                                                                           | **RegA+**               |
+| If both the company and existing shareholders are selling shares, give the amounts of shares that will be sold by each                                               | `share_sales_info`                  | -                                                                                                                                                           | **RegA+**               |
+| Identify any selling shareholders and give the amount of shares s/he will own before and after the Offering                                                          | `selling_shareholders_info`         | -                                                                                                                                                           | **RegA+**               |
+| Is the company offering Perks to investors? If yes describe what the perks are and tiers if any:                                                                     | `offering_perks_radio`              | Options: `Yes` or `No`                                                                                                                                      | **RegA+**               |
+| Tiers cards:                                                                                                                                                         | `investor_perk_tiers`               | If `offering_perks_radio` is true                                                                                                                           | **RegA+**               |
+| How long do you intend to keep the offer open?                                                                                                                       | `offer_open_duration`               | -                                                                                                                                                           | **RegA+** and **RegCF** |
+| Has your board of directors and shareholders authorized the current offering?                                                                                        | `authorized_current_offering_radio` | Options: `Yes` or `No`                                                                                                                                      | **RegA+**               |
+| What type of securities are you offering?                                                                                                                            | `securities_offering_type`          | Checkbox options: `Common`, `Preferred`, `Franctional`, `Security Token`, `Digital Securities`, `NFT`, `Stable Coin`,`Straight Debt` or `Convertible Debt ` | **RegA+** and **RegCF** |
+| As you are offering convertible debt, what are the terms of the conversion to equity or ownership status?                                                            | `equity_terms_conversion`           | If `securities_offering_type`is`Convertible Debt`                                                                                                           | **RegA+** and **RegCF** |
+| Will this offering be done concurrently with any other capital raising (such as an offering to accredited investors)?                                                | `concurrent_raising`                | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
+| Does the concurrent capital raising include terms or pricing that differs from the current offering?                                                                 | `concurrent_raising_terms`          | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
+| What are the terms of the conversion to equity or ownership status?                                                                                                  | `conversion_terms`                  | -                                                                                                                                                           | **RegCF**               |
+| Will you accept oversubscriptions?                                                                                                                                   | `accept_oversubscriptions`          | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
+| Up to what amount?                                                                                                                                                   | `oversubscription_limit`            | -                                                                                                                                                           | **RegCF**               |
+| How much will you pay the broker or funding portal (i.e., the commission or fixed fee)?                                                                              | `broker_portal_payment`             | Options: `commission` (Commission (4%)) or `fixed_f_ee` (Fixed Fee ($15,000 USD))                                                                           | **RegCF**               |
+| Will the broker or funding portal be receiving shares as well?                                                                                                       | `broker_portal_shares`              | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
 | **Label**                                                                                                   | **Upload String**                | **Observations**                               | **Regulation** |
 | ----------------------------------------------------------------------------------------------------------- | -------------------------------- | ---------------------------------------------- | -------------- |
 | Please provide the minutes from the board meeting(s) and shareholder consent (if required). Upload feature: | `co.authorized_current_offering` | If `authorized_current_offering_radio` is true | **RegA+**      |
+| If you have a listing or placement agreement with such person(s), please provide it.                        | `co.listing_placement_agreement` | If `engaging_broker_dealer` is true            | **RegCF**      |
 
 </details>
 
