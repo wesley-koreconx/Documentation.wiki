@@ -1867,7 +1867,12 @@ _does not have variables_
       "debt_payment_details": "string",
       "creditors_as_company_affiliates": "boolean",
       "asset_acquisition_details": "string",
+
+      // RegA+
       "use_of_proceeds_and_fallback_plan": "string",
+
+      // RegCF
+      "current_offering_authorized": "boolean",
     },
     "costs": {
       "services": [
@@ -2001,7 +2006,12 @@ _does not have variables_
     "debt_payment_details": "string",
     "creditors_as_company_affiliates": "boolean",
     "asset_acquisition_details": "string",
-    "use_of_proceeds_and_fallback_plan": "string",
+
+    // RegA+
+      "use_of_proceeds_and_fallback_plan": "string",
+
+      // RegCF
+      "current_offering_authorized": "boolean",
   },
   "costs": {
     "services": [
@@ -2107,24 +2117,26 @@ _does not have variables_
 **Legal Section > Current Offering > Proceeds**
 ![legal-section--current-offering--proceeds--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/42e4190a-2215-4567-a298-fe5b14f25fd3)
 
-| **Label**                                                                                                                                                                                                                                 | **Variable**                                    | **Observations**                                                                  | **Regulation** |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------- | -------------- |
-| How will your securities be priced, or what interest rate will the securities bear?                                                                                                                                                       | `securities_pricing_or_interest_rate`           |                                                                                   | **RegA+**      |
-| Did you decide the price or interest rate internally, or did you use a valuation service?                                                                                                                                                 | `pricing_decision_source`                       | Options: `Internally` or `Valuation Service`                                      | **RegA+**      |
-| Please explain how the valuation was reached. Did it depend on internal projections of cashflow, analysis of comparable companies, or some other method? Share the method you used and the calculations you made to reach this valuation. | `pricing_decision_source_description`           | If `pricing_decision_source` is`Internally`                                       | **RegA+**      |
-| Please provide their report or a link to their report.                                                                                                                                                                                    | `provide_report_or_link_to_report`              | If `pricing_decision_source` is`Valuation Service`                                | **RegA+**      |
-| Please detail your use of proceeds (starting with the amount company will receive after paying commission and the costs of the offering). Be specific.                                                                                    | `detailed_use_of_proceeds`                      | -                                                                                 | **RegA+**      |
-| Will any of the proceeds be used to make payments (including salary) to officers or directors, or to acquire securities previously issued to affiliates of the company?                                                                   | `proceeds_for_officers_or_affiliate_securities` | Options: `Yes` or `No`                                                            | **RegA+**      |
-| Any portion of the proceeds will be used to pay off debt, please give details of the debt (amount, interest rate, date incurred, what debt was used for).                                                                                 | `debt_payment_details`                          | If `proceeds_for_officers_or_affiliate_securities`is true                         | **RegA+**      |
-| Are any of the creditors affiliates of the company?                                                                                                                                                                                       | `creditors_as_company_affiliates`               | Options: `Yes` or `No`, if `proceeds_for_officers_or_affiliate_securities`is true | **RegA+**      |
-| Describe any assets (e.g., real estate, plant) to be acquired with proceeds, and say who the asset is to be acquired from and at what price. If the proceeds are not enough to acquire the asset, where will the rest come from?          | `asset_acquisition_details`                     | -                                                                                 | **RegA+**      |
-| If the total amount of the Offering is not achieved, how will you use the proceeds? What is your fallback plan for other funds you might need?                                                                                            | `use_of_proceeds_and_fallback_plan`             | -                                                                                 | **RegA+**      |
+| **Label**                                                                                                                                                                                                                                 | **Variable**                                    | **Observations**                                                                  | **Regulation**          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------- |
+| How will your securities be priced, or what interest rate will the securities bear?                                                                                                                                                       | `securities_pricing_or_interest_rate`           |                                                                                   | **RegA+** and **RegCF** |
+| Did you decide the price or interest rate internally, or did you use a valuation service?                                                                                                                                                 | `pricing_decision_source`                       | Options: `Internally` or `Valuation Service`                                      | **RegA+** and **RegCF** |
+| Please explain how the valuation was reached. Did it depend on internal projections of cashflow, analysis of comparable companies, or some other method? Share the method you used and the calculations you made to reach this valuation. | `pricing_decision_source_description`           | If `pricing_decision_source` is`Internally`                                       | **RegA+** and **RegCF** |
+| Please provide their report or a link to their report.                                                                                                                                                                                    | `provide_report_or_link_to_report`              | If `pricing_decision_source` is`Valuation Service`                                | **RegA+** and **RegCF** |
+| Please detail your use of proceeds (starting with the amount company will receive after paying commission and the costs of the offering). Be specific.                                                                                    | `detailed_use_of_proceeds`                      | -                                                                                 | **RegA+** and **RegCF** |
+| Will any of the proceeds be used to make payments (including salary) to officers or directors, or to acquire securities previously issued to affiliates of the company?                                                                   | `proceeds_for_officers_or_affiliate_securities` | Options: `Yes` or `No`                                                            | **RegA+** and **RegCF** |
+| Any portion of the proceeds will be used to pay off debt, please give details of the debt (amount, interest rate, date incurred, what debt was used for).                                                                                 | `debt_payment_details`                          | If `proceeds_for_officers_or_affiliate_securities`is true                         | **RegA+** and **RegCF** |
+| Are any of the creditors affiliates of the company?                                                                                                                                                                                       | `creditors_as_company_affiliates`               | Options: `Yes` or `No`, if `proceeds_for_officers_or_affiliate_securities`is true | **RegA+** and **RegCF** |
+| Describe any assets (e.g., real estate, plant) to be acquired with proceeds, and say who the asset is to be acquired from and at what price. If the proceeds are not enough to acquire the asset, where will the rest come from?          | `asset_acquisition_details`                     | -                                                                                 | **RegA+** and **RegCF** |
+| If the total amount of the Offering is not achieved, how will you use the proceeds? What is your fallback plan for other funds you might need?                                                                                            | `use_of_proceeds_and_fallback_plan`             | -                                                                                 | **RegA+**               |
+| Has your board of directors and shareholders authorized the current offering?                                                                                                                                                             | `current_offering_authorized`                   | Options: `Yes` or `No`                                                            | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                              | **Upload String**             | **Observations**                                    | **Regulation** |
-| ------------------------------------------------------ | ----------------------------- | --------------------------------------------------- | -------------- |
-| Please provide their report or a link to their report. | `co.valuation_service_report` | If `pricing_decision_source` is `Valuation Service` | **RegA+**      |
+| **Label**                                                                                   | **Upload String**             | **Observations**                                    | **Regulation** |
+| ------------------------------------------------------------------------------------------- | ----------------------------- | --------------------------------------------------- | -------------- |
+| Please provide their report or a link to their report.                                      | `co.valuation_service_report` | If `pricing_decision_source` is `Valuation Service` | **RegA+**      |
+| Please provide the minutes from the board meeting(s) and shareholder consent (if required). | `co.minutes_board_meeting`    | If `current_offering_authorized` is true            | **RegCF**      |
 
 </details>
 
