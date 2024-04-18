@@ -2233,13 +2233,14 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                                                                                                                                                                | **Upload String**                | **Observations** | **Regulation** |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------- | ---------------- | -------------- |
-| If you have a listing or placement agreement with Broker-Dealer, placement agent or funding platform, please provide it.                                                                                                 | `co.listing_placement_agreement` | -                | **RegA+**      |
-| What are the terms of the conversion to equity or ownership status?                                                                                                                                                      | `co.terms_conversion`            | -                | **RegA+**      |
-| Please provide the minutes from the board meeting(s) and shareholder consent (if required)                                                                                                                               | `co.minutes_board_meeting`       | -                | **RegA+**      |
-| If this IDR relates to an offering under Tier 2 of Regulation A that has already been filed with the SEC, please provide copies of all notice filings made to state regulatory authorities with respect to this offering | `co.copies_notice_fillings`      | -                | **RegA+**      |
-| If you have, please provide the documents that describes the terms of each class of securities outstanding. For preferred stock this might be called a Certificate of Designations                                       | `co.certificate_designations`    | -                | **RegA+**      |
+| **Label**                                                                                                                                                                                                                | **Upload String**                | **Observations**                | **Regulation**          |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------- | ------------------------------- | ----------------------- |
+| If you have a listing or placement agreement with Broker-Dealer, placement agent or funding platform, please provide it.                                                                                                 | `co.listing_placement_agreement` | Same upload as the "Shares" tab | **RegA+** and **RegCF** |
+| What are the terms of the conversion to equity or ownership status?                                                                                                                                                      | `co.terms_conversion`            | -                               | **RegA+** and **RegCF** |
+| Please provide the minutes from the board meeting(s) and shareholder consent (if required)                                                                                                                               | `co.minutes_board_meeting`       | -                               | **RegA+** and **RegCF** |
+| If this IDR relates to an offering under Tier 2 of Regulation A that has already been filed with the SEC, please provide copies of all notice filings made to state regulatory authorities with respect to this offering | `co.copies_notice_fillings`      | -                               | **RegA+**               |
+| If you have, please provide the documents that describes the terms of each class of securities outstanding. For preferred stock this might be called a Certificate of Designations                                       | `co.certificate_designations`    | -                               | **RegA+**               |
+| If so, please send us the document that describes the terms of each class of securities. (For preferred stock this might be called a Certificate of Designations).                                                       | `co.terms_class_securities`      | Same upload as the "Costs" tab  | **RegCF**               |
 
 </details>
 
@@ -2258,13 +2259,14 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                                                                                                                                                                                    | **Upload String**           | **Observations** | **Regulation** |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | ---------------- | -------------- |
-| If the company has sold securities to officers, directors, promoters or other affiliates, please have your accountants provide a “dilution table” comparing effective cash contribution of such persons to price of securities to the public | `co.dilution_table`         | -                | **RegA+**      |
-| Report from securities valuation service                                                                                                                                                                                                     | `co.securities_valuation`   | -                | **RegA+**      |
-| Any Private Placement Memorandum or equivalent document used in previous offerings (if more than one, provide only those used within last 12 months)                                                                                         | `co.private_placement`      | -                | **RegA+**      |
-| Any promotional materials (slide decks, videos, etc.) to be used in this Offering or used as “testing the waters” materials                                                                                                                  | `co.promotional_material`   | -                | **RegA+**      |
-| Subscription agreement (if you have one that you prefer to use; otherwise Law Firm will provide this)                                                                                                                                        | `co.subscription_agreement` | -                | **RegA+**      |
+| **Label**                                                                                                                                                                                                                                    | **Upload String**           | **Observations** | **Regulation**          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- | ---------------- | ----------------------- |
+| If the company has sold securities to officers, directors, promoters or other affiliates, please have your accountants provide a “dilution table” comparing effective cash contribution of such persons to price of securities to the public | `co.dilution_table`         | -                | **RegA+**               |
+| Report from securities valuation service                                                                                                                                                                                                     | `co.securities_valuation`   | -                | **RegA+** and **RegCF** |
+| Any Private Placement Memorandum or equivalent document used in previous offerings (if more than one, provide only those used within last 12 months)                                                                                         | `co.private_placement`      | -                | **RegA+** and **RegCF** |
+| Any promotional materials (slide decks, videos, etc.) to be used in this Offering or used as “testing the waters” materials                                                                                                                  | `co.promotional_material`   | -                | **RegA+** and **RegCF** |
+| Subscription agreement (if you have one that you prefer to use; otherwise Law Firm will provide this)                                                                                                                                        | `co.subscription_agreement` | -                | **RegA+** and **RegCF** |
+| Description of the terms of the securities to be offered                                                                                                                                                                                     | `co.securities_terms`       | -                | **RegCF**               |
 
 </details>
 
@@ -2619,11 +2621,17 @@ _does not have variables_
       "has_patents_copyrights_trademarks": "boolean",
       "patent_number": "string",
       "applied_patents_copyrights_trademarks": "boolean",
+      "have_you_undertaken_any_ip_evaluation_by_third_party": "boolean",
+
+      // RegA+
       "how_do_you_know_intellectual_property": "string",
       "have_they_transferred_it_to_the_company": "string",
       "what_patents_or_other_intellectual_property_company_rely_on": "string",
       "any_threats_to_your_intellectual_property_portfolio": "boolean",
-      "have_you_undertaken_any_ip_evaluation_by_third_party": "boolean"
+
+      // RegCF
+      "company_reliance_on_intellectual_property": "boolean",
+      "explain_intellectual_property_reliance": "string"
     }
   }
 }
@@ -2644,11 +2652,17 @@ _does not have variables_
     "has_patents_copyrights_trademarks": "boolean",
     "patent_number": "string",
     "applied_patents_copyrights_trademarks": "boolean",
+    "have_you_undertaken_any_ip_evaluation_by_third_party": "boolean",
+
+    // RegA+
     "how_do_you_know_intellectual_property": "string",
     "have_they_transferred_it_to_the_company": "string",
     "what_patents_or_other_intellectual_property_company_rely_on": "string",
     "any_threats_to_your_intellectual_property_portfolio": "boolean",
-    "have_you_undertaken_any_ip_evaluation_by_third_party": "boolean"
+
+    // RegCF
+    "company_reliance_on_intellectual_property": "boolean",
+    "explain_intellectual_property_reliance": "string"
   }
 }
 ```
@@ -2663,16 +2677,18 @@ _does not have variables_
 **Legal Section > Intellectual Property > Details**
 ![legal-section--intellectual-property--details--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/a9ad2ad0-2e5c-4b16-a92c-1294e1190a4c)
 
-| **Label**                                                                                                                | **Variable**                                                  | **Observations**                               | **Regulation** |
-| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- | ---------------------------------------------- | -------------- |
-| Do you currently own any patents, copyrights, or trademarks?                                                             | `has_patents_copyrights_trademarks`                           | Options: `Yes` or `No`                         | **RegA+**      |
-| Please provide the patent number.                                                                                        | `patent_number`                                               | If `has_patents_copyrights_trademarks` is true | **RegA+**      |
-| Have you applied for any patents, copyrights, or trademarks?                                                             | `applied_patents_copyrights_trademarks`                       | Options: `Yes` or `No`                         | **RegA+**      |
-| How do you know the Company owns and can protect that intellectual property?                                             | `how_do_you_know_intellectual_property`                       | -                                              | **RegA+**      |
-| If any employees or officers originally had title to the intellectual property, have they transferred it to the Company? | `have_they_transferred_it_to_the_company`                     | -                                              | **RegA+**      |
-| What patents or other intellectual property does the Company rely on?                                                    | `what_patents_or_other_intellectual_property_company_rely_on` | -                                              | **RegA+**      |
-| Are there any threats to your intellectual property portfolio?                                                           | `any_threats_to_your_intellectual_property_portfolio`         | Options: `Yes` or `No`                         | **RegA+**      |
-| Have you undertaken any IP audit, IP evaluation, or patent evaluation by a third party?                                  | `have_you_undertaken_any_ip_evaluation_by_third_party`        | Options: `Yes` or `No`                         | **RegA+**      |
+| **Label**                                                                                                                | **Variable**                                                  | **Observations**                               | **Regulation**          |
+| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------- | ---------------------------------------------- | ----------------------- |
+| Do you currently own any patents, copyrights, or trademarks?                                                             | `has_patents_copyrights_trademarks`                           | Options: `Yes` or `No`                         | **RegA+** and **RegCF** |
+| Please provide the patent number.                                                                                        | `patent_number`                                               | If `has_patents_copyrights_trademarks` is true | **RegA+** and **RegCF** |
+| Have you applied for any patents, copyrights, or trademarks?                                                             | `applied_patents_copyrights_trademarks`                       | Options: `Yes` or `No`                         | **RegA+** and **RegCF** |
+| How do you know the Company owns and can protect that intellectual property?                                             | `how_do_you_know_intellectual_property`                       | -                                              | **RegA+**               |
+| If any employees or officers originally had title to the intellectual property, have they transferred it to the Company? | `have_they_transferred_it_to_the_company`                     | -                                              | **RegA+**               |
+| What patents or other intellectual property does the Company rely on?                                                    | `what_patents_or_other_intellectual_property_company_rely_on` | -                                              | **RegA+**               |
+| Are there any threats to your intellectual property portfolio?                                                           | `any_threats_to_your_intellectual_property_portfolio`         | Options: `Yes` or `No`                         | **RegA+**               |
+| Have you undertaken any IP audit, IP evaluation, or patent evaluation by a third party?                                  | `have_you_undertaken_any_ip_evaluation_by_third_party`        | Options: `Yes` or `No`                         | **RegA+** and **RegCF** |
+| Does the company rely on any intellectual property?                                                                      | `company_reliance_on_intellectual_property`                   | Options: `Yes` or `No`                         | **RegCF**               |
+| Explain                                                                                                                  | `explain_intellectual_property_reliance`                      | -                                              | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
@@ -2697,10 +2713,11 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                               | **Upload String**      | **Observations** | **Regulation** |
-| ----------------------------------------------------------------------- | ---------------------- | ---------------- | -------------- |
-| Cover page for any patent, copyright, or trademark application          | `ip.cover_page_patent` | -                | **RegA+**      |
-| Agreements assigning any patent, copyright, or trademark to the Company | `ip.agreements_patent` | -                | **RegA+**      |
+| **Label**                                                               | **Upload String**         | **Observations** | **Regulation** |
+| ----------------------------------------------------------------------- | ------------------------- | ---------------- | -------------- |
+| Cover page for any patent, copyright, or trademark application          | `ip.cover_page_patent`    | -                | **RegA+**      |
+| Agreements assigning any patent, copyright, or trademark to the Company | `ip.agreements_patent`    | -                | **RegA+**      |
+| Any third-party IP audit or evaluation                                  | `ip.third_party_ip_audit` | -                | **RegCF**      |
 
 </details>
 
