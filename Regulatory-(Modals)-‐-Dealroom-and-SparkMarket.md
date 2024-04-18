@@ -2631,7 +2631,7 @@ _does not have variables_
 
       // RegCF
       "company_reliance_on_intellectual_property": "boolean",
-      "explain_intellectual_property_reliance": "string"
+      "explain_intellectual_property_reliance": "string | null"
     }
   }
 }
@@ -2662,7 +2662,7 @@ _does not have variables_
 
     // RegCF
     "company_reliance_on_intellectual_property": "boolean",
-    "explain_intellectual_property_reliance": "string"
+    "explain_intellectual_property_reliance": "string | null"
   }
 }
 ```
