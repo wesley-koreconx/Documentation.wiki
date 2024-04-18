@@ -2327,7 +2327,7 @@ _does not have variables_
       "factors_affect_event_time": "string | null",
       "anticipate_gross_margins_change": "string",
       "overheads_hq_costs_change": "string",
-      "company_cash_burn_rate": "string",
+      "if_company_cash_burn_rate": "string",
       "factors_change_cash_burn_rate": "string | null",
       "commitments_capital_expenditures_year": "string",
       "commitments_capital_expenditures_three_years": "string",
@@ -2337,6 +2337,7 @@ _does not have variables_
 
       // RegCF
       "material_changes": "boolean",
+      "company_cash_burn_rate": "string | null",
       "burn_rate_change": "boolean",
       "continuation_current_trends": "boolean",
       "future_financing": "string",
@@ -2418,7 +2419,7 @@ _does not have variables_
     "factors_affect_event_time": "string | null",
     "anticipate_gross_margins_change": "string",
     "overheads_hq_costs_change": "string",
-    "company_cash_burn_rate": "string",
+    "if_company_cash_burn_rate": "string",
     "factors_change_cash_burn_rate": "string | null",
     "commitments_capital_expenditures_year": "string",
     "commitments_capital_expenditures_three_years": "string",
@@ -2428,6 +2429,7 @@ _does not have variables_
 
     // RegCF
     "material_changes": "boolean",
+    "company_cash_burn_rate": "string | null",
     "burn_rate_change": "boolean",
     "continuation_current_trends": "boolean",
     "future_financing": "string",
@@ -2520,7 +2522,7 @@ _does not have uploads_
 | What things may affect when that event occurs?                                                                                | `factors_affect_event_time`                    | If `has_profits` is false | **RegA+**               |
 | How do you anticipate gross margins changing over the coming year and what events could affect them?                          | `anticipate_gross_margins_change`              | -                         | **RegA+** and **RegCF** |
 | How will overheads or HQ costs change over the coming year?                                                                   | `overheads_hq_costs_change`                    | -                         | **RegA+**               |
-| If the company is not yet profitable, how much cash does the company currently have on hand, and what is its burn rate?       | `company_cash_burn_rate`                       | -                         | **RegA+** and **RegCF** |
+| If the company is not yet profitable, how much cash does the company currently have on hand, and what is its burn rate?       | `if_company_cash_burn_rate`                    | -                         | **RegA+**               |
 | What would change that?                                                                                                       | `factors_change_cash_burn_rate`                | -                         | **RegA+** and **RegCF** |
 | What commitments do you have to make capital expenditures or repay debt over the coming year?                                 | `commitments_capital_expenditures_year`        | -                         | **RegA+**               |
 | What commitments do you have to make capital expenditures or repay debt over the next three years?                            | `commitments_capital_expenditures_three_years` | -                         | **RegA+**               |
@@ -2528,6 +2530,7 @@ _does not have uploads_
 | Has the company filed federal and state taxes?                                                                                | `filed_taxes`                                  | Options: `Yes` or `No`    | **RegA+**               |
 | Please explain why                                                                                                            | `explain_taxes_filing`                         | If `filed_taxes` is false | **RegA+**               |
 | Have any material changes to the financial condition of the company occurred since the end dates of the financial statements? | `material_changes`                             | Options: `Yes` or `No`    | **RegCF**               |
+| How much cash does the company currently have on hand, and what is its burn rate?                                             | `company_cash_burn_rate`                       | -                         | **RegCF**               |
 | Will that burn rate change after the offering?                                                                                | `burn_rate_change`                             | Options: `Yes` or `No`    | **RegCF**               |
 | Are current trends in the financial statements likely to continue?                                                            | `continuation_current_trends`                  | Options: `Yes` or `No`    | **RegCF**               |
 | After this offering, what are the future financing needs of the company?                                                      | `future_financing`                             |                           | **RegCF**               |
