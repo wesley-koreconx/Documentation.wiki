@@ -2540,9 +2540,9 @@ _does not have uploads_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                              | **Upload String** | **Observations**         | **Regulation** |
-| -------------------------------------- | ----------------- | ------------------------ | -------------- |
-| Please provide a tax return transcript | ``                | If `filed_taxes` is true | **RegA+**      |
+| **Label**                              | **Upload String**   | **Observations**         | **Regulation** |
+| -------------------------------------- | ------------------- | ------------------------ | -------------- |
+| Please provide a tax return transcript | `fi.tax_transcript` | If `filed_taxes` is true | **RegA+**      |
 
 </details>
 
