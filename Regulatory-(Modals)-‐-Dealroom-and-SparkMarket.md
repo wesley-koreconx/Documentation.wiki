@@ -2323,22 +2323,23 @@ _does not have variables_
     },
     "profits": {
       "has_profits": "boolean",
+      "company_cash_burn_rate": "string | null",
       "anticipate_profits_time": "string | null",
       "factors_affect_event_time": "string | null",
+      "burn_rate_change": "boolean",
       "anticipate_gross_margins_change": "string",
       "overheads_hq_costs_change": "string",
-      "if_company_cash_burn_rate": "string",
       "factors_change_cash_burn_rate": "string | null",
+      "financial_resources": "string",
+
+      // RegA+
       "commitments_capital_expenditures_year": "string",
       "commitments_capital_expenditures_three_years": "string",
-      "financial_resources": "string",
       "filed_taxes": "boolean",
       "explain_taxes_filing": "string | null",
 
       // RegCF
       "material_changes": "boolean",
-      "company_cash_burn_rate": "string | null",
-      "burn_rate_change": "boolean",
       "continuation_current_trends": "boolean",
       "future_financing": "string",
       "concurrent_reg_d": "boolean",
@@ -2415,22 +2416,23 @@ _does not have variables_
   },
   "profits": {
     "has_profits": "boolean",
+    "company_cash_burn_rate": "string | null",
     "anticipate_profits_time": "string | null",
     "factors_affect_event_time": "string | null",
+    "burn_rate_change": "boolean",
     "anticipate_gross_margins_change": "string",
     "overheads_hq_costs_change": "string",
-    "if_company_cash_burn_rate": "string",
     "factors_change_cash_burn_rate": "string | null",
+    "financial_resources": "string",
+
+    // RegA+
     "commitments_capital_expenditures_year": "string",
     "commitments_capital_expenditures_three_years": "string",
-    "financial_resources": "string",
     "filed_taxes": "boolean",
     "explain_taxes_filing": "string | null",
 
     // RegCF
     "material_changes": "boolean",
-    "company_cash_burn_rate": "string | null",
-    "burn_rate_change": "boolean",
     "continuation_current_trends": "boolean",
     "future_financing": "string",
     "concurrent_reg_d": "boolean",
@@ -2515,27 +2517,26 @@ _does not have uploads_
 **Legal Section > Financial Information > Profits**
 ![legal-section--financial-information--profits--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/9924a597-b42f-47b7-9829-9a00463df27b)
 
-| **Label**                                                                                                                     | **Variable**                                   | **Observations**          | **Regulation**          |
-| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------- | ----------------------- |
-| Does the company have profits?                                                                                                | `has_profits`                                  | Options: `Yes` or `No`    | **RegA+** and **RegCF** |
-| When do you anticipate profits?                                                                                               | `anticipate_profits_time`                      | If `has_profits` is false | **RegA+**               |
-| What things may affect when that event occurs?                                                                                | `factors_affect_event_time`                    | If `has_profits` is false | **RegA+**               |
-| How do you anticipate gross margins changing over the coming year and what events could affect them?                          | `anticipate_gross_margins_change`              | -                         | **RegA+** and **RegCF** |
-| How will overheads or HQ costs change over the coming year?                                                                   | `overheads_hq_costs_change`                    | -                         | **RegA+**               |
-| If the company is not yet profitable, how much cash does the company currently have on hand, and what is its burn rate?       | `if_company_cash_burn_rate`                    | -                         | **RegA+**               |
-| What would change that?                                                                                                       | `factors_change_cash_burn_rate`                | -                         | **RegA+** and **RegCF** |
-| What commitments do you have to make capital expenditures or repay debt over the coming year?                                 | `commitments_capital_expenditures_year`        | -                         | **RegA+**               |
-| What commitments do you have to make capital expenditures or repay debt over the next three years?                            | `commitments_capital_expenditures_three_years` | -                         | **RegA+**               |
-| What other financial resources do you have (for example, bank lines of credit, cash)?                                         | `financial_resources`                          | -                         | **RegA+** and **RegCF** |
-| Has the company filed federal and state taxes?                                                                                | `filed_taxes`                                  | Options: `Yes` or `No`    | **RegA+**               |
-| Please explain why                                                                                                            | `explain_taxes_filing`                         | If `filed_taxes` is false | **RegA+**               |
-| Have any material changes to the financial condition of the company occurred since the end dates of the financial statements? | `material_changes`                             | Options: `Yes` or `No`    | **RegCF**               |
-| How much cash does the company currently have on hand, and what is its burn rate?                                             | `company_cash_burn_rate`                       | -                         | **RegCF**               |
-| Will that burn rate change after the offering?                                                                                | `burn_rate_change`                             | Options: `Yes` or `No`    | **RegCF**               |
-| Are current trends in the financial statements likely to continue?                                                            | `continuation_current_trends`                  | Options: `Yes` or `No`    | **RegCF**               |
-| After this offering, what are the future financing needs of the company?                                                      | `future_financing`                             |                           | **RegCF**               |
-| Do you have a concurrent Reg D offering?                                                                                      | `concurrent_reg_d`                             | Options: `Yes` or `No`    | **RegCF**               |
-| Please specify the needs after your Reg CF separately from your Reg D offering.                                               | `separate_reg_cf_reg_d`                        |                           | **RegCF**               |
+| **Label**                                                                                                                     | **Variable**                                   | **Observations**                                  | **Regulation**          |
+| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ------------------------------------------------- | ----------------------- |
+| Does the company have profits?                                                                                                | `has_profits`                                  | Options: `Yes` or `No`                            | **RegA+** and **RegCF** |
+| How much cash does the company currently have on hand, and what is its burn rate?                                             | `company_cash_burn_rate`                       |                                                   | **RegA+** and **RegCF** |
+| When do you anticipate profits?                                                                                               | `anticipate_profits_time`                      | If `has_profits` is false                         | **RegA+** and **RegCF** |
+| What things may affect when that event occurs?                                                                                | `factors_affect_event_time`                    | If `has_profits` is false                         | **RegA+** and **RegCF** |
+| Will that burn rate change after the offering?                                                                                | `burn_rate_change`                             | Options: `Yes` or `No`, If `has_profits` is false | **RegA+** and **RegCF** |
+| How do you anticipate gross margins changing over the coming year and what events could affect them?                          | `anticipate_gross_margins_change`              |                                                   | **RegA+** and **RegCF** |
+| How will overheads or HQ costs change over the coming year?                                                                   | `overheads_hq_costs_change`                    |                                                   | **RegA+** and **RegCF** |
+| What would change that?                                                                                                       | `factors_change_cash_burn_rate`                |                                                   | **RegA+** and **RegCF** |
+| What commitments do you have to make capital expenditures or repay debt over the coming year?                                 | `commitments_capital_expenditures_year`        |                                                   | **RegA+**               |
+| What commitments do you have to make capital expenditures or repay debt over the next three years?                            | `commitments_capital_expenditures_three_years` |                                                   | **RegA+**               |
+| What other financial resources do you have (for example, bank lines of credit, cash)?                                         | `financial_resources`                          |                                                   | **RegA+** and **RegCF** |
+| Has the company filed federal and state taxes?                                                                                | `filed_taxes`                                  | Options: `Yes` or `No`                            | **RegA+**               |
+| Please explain why                                                                                                            | `explain_taxes_filing`                         | If `filed_taxes` is false                         | **RegA+**               |
+| Have any material changes to the financial condition of the company occurred since the end dates of the financial statements? | `material_changes`                             | Options: `Yes` or `No`                            | **RegCF**               |
+| Are current trends in the financial statements likely to continue?                                                            | `continuation_current_trends`                  | Options: `Yes` or `No`                            | **RegCF**               |
+| After this offering, what are the future financing needs of the company?                                                      | `future_financing`                             |                                                   | **RegCF**               |
+| Do you have a concurrent Reg D offering?                                                                                      | `concurrent_reg_d`                             | Options: `Yes` or `No`                            | **RegCF**               |
+| Please specify the needs after your Reg CF separately from your Reg D offering.                                               | `separate_reg_cf_reg_d`                        |                                                   | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
