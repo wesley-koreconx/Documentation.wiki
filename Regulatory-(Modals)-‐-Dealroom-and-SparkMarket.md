@@ -2798,13 +2798,18 @@ _does not have variables_
     "market": {
       "principal_risks_faced_by_company": "string",
       "anticipated_legal_regulatory_changes": "string",
-      "competitors_with_more_resources": "string",
-      "competitors_pricing_changes": "string",
+      "important_potential_regulatory_changes": "string",
+      "competitors_with_more_resources": "boolean",
+      "competitor_pricing_ability": "boolean",
+      "competitor_pricing_details": "string | null",
       "market_trends": "string",
       "grasp_of_market_size": "boolean",
       "new_market": "boolean",
       "potential_changes_in_market_size": "string",
-      "sources_for_market_size_estimation": "string"
+      "sources_for_market_size_estimation": "string",
+
+      // RegCF
+      "market_size": "string"
     },
     "company": {
       "reliance_on_unique_providers": "string",
@@ -2836,13 +2841,18 @@ _does not have variables_
   "market": {
     "principal_risks_faced_by_company": "string",
     "anticipated_legal_regulatory_changes": "string",
-    "competitors_with_more_resources": "string",
-    "competitors_pricing_changes": "string",
+    "important_potential_regulatory_changes": "string",
+    "competitors_with_more_resources": "boolean",
+    "competitor_pricing_ability": "boolean",
+    "competitor_pricing_details": "string | null",
     "market_trends": "string",
     "grasp_of_market_size": "boolean",
     "new_market": "boolean",
     "potential_changes_in_market_size": "string",
-    "sources_for_market_size_estimation": "string"
+    "sources_for_market_size_estimation": "string",
+
+    // RegCF
+    "market_size": "string"
   },
   "company": {
     "reliance_on_unique_providers": "string",
@@ -2869,17 +2879,20 @@ _does not have variables_
 **Legal Section > Business Risk > Market**
 ![legal-section--business-risks--market--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/9998ef60-cedf-4b1c-b2f5-5e63844e6505)
 
-| **Label**                                                                                                                                                                                                    | **Variable**                           | **Observations**       | **Regulation** |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- | ---------------------- | -------------- |
-| What do you see as the principal risks faced by your company?                                                                                                                                                | `principal_risks_faced_by_company`     | -                      | **RegA+**      |
-| Please describe any anticipated legal or regulatory changes that will impact the company or its industry. Are there any regulatory changes that aren’t pending but that would be important if they happened? | `anticipated_legal_regulatory_changes` | -                      | **RegA+**      |
-| Do any of your competitors have more resources than you do?                                                                                                                                                  | `competitors_with_more_resources`      | -                      | **RegA+**      |
-| Do any of your competitors have the ability to make pricing changes that you can’t match or that would be painful to have to match? Please give details                                                      | `competitors_pricing_changes`          | -                      | **RegA+**      |
-| Please describe any current or anticipated trends in the market that may impact the company                                                                                                                  | `market_trends`                        | -                      | **RegA+**      |
-| Do you have a good grasp of the market size for your service or product?                                                                                                                                     | `grasp_of_market_size`                 | Options: `Yes` or `No` | **RegA+**      |
-| Is it a new market?                                                                                                                                                                                          | `new_market`                           | Options: `Yes` or `No` | **RegA+**      |
-| How might it change, and in response to what?                                                                                                                                                                | `potential_changes_in_market_size`     | -                      | **RegA+**      |
-| What are the sources you use to estimate the market size?                                                                                                                                                    | `sources_for_market_size_estimation`   | -                      | **RegA+**      |
+| **Label**                                                                                                                           | **Variable**                             | **Observations**                         | **Regulation**          |
+| ----------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ---------------------------------------- | ----------------------- |
+| What do you see as the principal risks faced by your company?                                                                       | `principal_risks_faced_by_company`       | -                                        | **RegA+** and **RegCF** |
+| Please describe any anticipated legal or regulatory changes that will impact the company or its industry.                           | `anticipated_legal_regulatory_changes`   | -                                        | **RegA+** and **RegCF** |
+| Are there any regulatory changes that aren’t pending but that would be important if they happened?                                  | `important_potential_regulatory_changes` | -                                        | **RegA+** and **RegCF** |
+| Do any of your competitors have more resources than you do?                                                                         | `competitors_with_more_resources`        | Options: `Yes` or `No`                   | **RegA+** and **RegCF** |
+| Do any of your competitors have the ability to make pricing changes that you can’t match or that would be painful to have to match? | `competitors_pricing_changes`            | Options: `Yes` or `No`                   | **RegA+** and **RegCF** |
+| Please give details                                                                                                                 | `competitor_pricing_details`             | If `competitors_pricing_changes` is true | **RegA+** and **RegCF** |
+| Please describe any current or anticipated trends in the market that may impact the company                                         | `market_trends`                          | -                                        | **RegA+** and **RegCF** |
+| Do you have a good grasp of the market size for your service or product?                                                            | `grasp_of_market_size`                   | Options: `Yes` or `No`                   | **RegA+** and **RegCF** |
+| Is it a new market?                                                                                                                 | `new_market`                             | Options: `Yes` or `No`                   | **RegA+** and **RegCF** |
+| How might it change, and in response to what?                                                                                       | `potential_changes_in_market_size`       | -                                        | **RegA+** and **RegCF** |
+| What are the sources you use to estimate the market size?                                                                           | `sources_for_market_size_estimation`     | -                                        | **RegA+** and **RegCF** |
+| What is the market size for your service or product?                                                                                | `market_size`                            | -                                        | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
