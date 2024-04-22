@@ -2362,8 +2362,16 @@ _does not have variables_
         "email_address": "string",
         "mobile_number": "string"
       },
+
+      // RegA
       "liens_on_property": "boolean",
-      "internal_controls": "boolean"
+      "internal_controls": "boolean",
+
+      // RegCF
+      "tax_filing_years": "string",
+      "tax_filing_current": "boolean",
+      "bank_accounts_location": "string",
+      "property_collateral_liens": "boolean"
     },
     "documents": {
       "???": "???"
@@ -2455,8 +2463,16 @@ _does not have variables_
       "email_address": "string",
       "mobile_number": "string"
     },
+
+    // RegA
     "liens_on_property": "boolean",
-    "internal_controls": "boolean"
+    "internal_controls": "boolean",
+
+    // RegCF
+    "tax_filing_years": "string",
+    "tax_filing_current": "boolean",
+    "bank_accounts_location": "string",
+    "property_collateral_liens": "boolean"
   },
   "documents": {
     "???": "???"
@@ -2554,22 +2570,26 @@ _does not have uploads_
 **Legal Section > Financial Information > Bank / Lender**
 ![legal-section--financial-information--bank-lender--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/0d16f531-8100-4f91-92db-cce5db101188)
 
-| **Label**                                                                                                        | **Variable**                              | **Observations**                   | **Regulation** |
-| ---------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------------------------- | -------------- |
-| Do you have a separate bank account for the Company?                                                             | `separate_bank_account`                   | Options: `Yes` or `No`             | **RegA+**      |
-| Bank                                                                                                             | `bank_officer_contact_info.bank`          | If `separate_bank_account` is true | **RegA+**      |
-| First Name                                                                                                       | `bank_officer_contact_info.first_name`    | If `separate_bank_account` is true | **RegA+**      |
-| Last Name                                                                                                        | `bank_officer_contact_info.last_name`     | If `separate_bank_account` is true | **RegA+**      |
-| Email Address                                                                                                    | `bank_officer_contact_info.email_address` | If `separate_bank_account` is true | **RegA+**      |
-| Mobile Number                                                                                                    | `bank_officer_contact_info.mobile_number` | If `separate_bank_account` is true | **RegA+**      |
-| Does the company have any outstanding loans from a lender?                                                       | `outstanding_loans`                       | Options: `Yes` or `No`             | **RegA+**      |
-| Lender Office                                                                                                    | `lender_contact_info.lender_office`       | If `outstanding_loans` is true     | **RegA+**      |
-| First Name                                                                                                       | `lender_contact_info.first_name`          | If `outstanding_loans` is true     | **RegA+**      |
-| Last Name                                                                                                        | `lender_contact_info.last_name`           | If `outstanding_loans` is true     | **RegA+**      |
-| Email Address                                                                                                    | `lender_contact_info.email_address`       | If `outstanding_loans` is true     | **RegA+**      |
-| Mobile Number                                                                                                    | `lender_contact_info.mobile_number`       | If `outstanding_loans` is true     | **RegA+**      |
-| Are there any liens on any of the Company’s property?                                                            | `liens_on_property`                       | Options: `Yes` or `No`             | **RegA+**      |
-| Does the company have internal controls in place for accounting, or any other regulatory compliance obligations? | `internal_controls`                       | Options: `Yes` or `No`             | **RegA+**      |
+| **Label**                                                                                                                          | **Variable**                              | **Observations**                   | **Regulation**          |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- | ---------------------------------- | ----------------------- |
+| Do you have a separate bank account for the Company?                                                                               | `separate_bank_account`                   | Options: `Yes` or `No`             | **RegA+** and **RegCF** |
+| Bank                                                                                                                               | `bank_officer_contact_info.bank`          | If `separate_bank_account` is true | **RegA+** and **RegCF** |
+| First Name                                                                                                                         | `bank_officer_contact_info.first_name`    | If `separate_bank_account` is true | **RegA+** and **RegCF** |
+| Last Name                                                                                                                          | `bank_officer_contact_info.last_name`     | If `separate_bank_account` is true | **RegA+** and **RegCF** |
+| Email Address                                                                                                                      | `bank_officer_contact_info.email_address` | If `separate_bank_account` is true | **RegA+** and **RegCF** |
+| Mobile Number                                                                                                                      | `bank_officer_contact_info.mobile_number` | If `separate_bank_account` is true | **RegA+** and **RegCF** |
+| Does the company have any outstanding loans from a lender?                                                                         | `outstanding_loans`                       | Options: `Yes` or `No`             | **RegA+** and **RegCF** |
+| Lender Office                                                                                                                      | `lender_contact_info.lender_office`       | If `outstanding_loans` is true     | **RegA+** and **RegCF** |
+| First Name                                                                                                                         | `lender_contact_info.first_name`          | If `outstanding_loans` is true     | **RegA+** and **RegCF** |
+| Last Name                                                                                                                          | `lender_contact_info.last_name`           | If `outstanding_loans` is true     | **RegA+** and **RegCF** |
+| Email Address                                                                                                                      | `lender_contact_info.email_address`       | If `outstanding_loans` is true     | **RegA+** and **RegCF** |
+| Mobile Number                                                                                                                      | `lender_contact_info.mobile_number`       | If `outstanding_loans` is true     | **RegA+** and **RegCF** |
+| Are there any liens on any of the Company’s property?                                                                              | `liens_on_property`                       | Options: `Yes` or `No`             | **RegA+**               |
+| Does the company have internal controls in place for accounting, or any other regulatory compliance obligations?                   | `internal_controls`                       | Options: `Yes` or `No`             | **RegA+**               |
+| For what years has the company filed federal and state taxes?                                                                      | `tax_filing_years`                        | -                                  | **RegCF**               |
+| Is the company current on its tax filings?                                                                                         | `tax_filing_current`                      | Options: `Yes` or `No`             | **RegCF**               |
+| Where does the company maintain bank accounts?                                                                                     | `bank_accounts_location`                  | -                                  | **RegCF**               |
+| Has the company pledged any property or assets as collateral or had any liens filed against the property or assets of the company? | `property_collateral_liens`               | Options: `Yes` or `No`             | **--**RegCF\*\*         |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
