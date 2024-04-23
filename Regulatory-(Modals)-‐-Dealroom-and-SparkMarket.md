@@ -3127,17 +3127,17 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
       "decimal_point_preference": "string",
 
       "revenue_share": "boolean",
-      "revenue_percent": "string",
-      "revenue_type": "string",
+      "revenue_percent": "string | null",
+      "revenue_type": "string | null",
 
       "dividend": "boolean",
-      "dividend_percent": "string",
-      "dividend_type": "string",
+      "dividend_percent": "string | null",
+      "dividend_type": "string | null",
 
       "warrants": "boolean",
-      "type_of_warrant": "string",
-      "price_per_warrant": "string",
-      "term_of_warrants_in_months": "string",
+      "type_of_warrant": "string | null",
+      "price_per_warrant": "string | null",
+      "term_of_warrants_in_months": "string | null",
 
       "selling_shareholders": "string",
       "min_amount_raise": "string",
@@ -3254,17 +3254,17 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
       "decimal_point_preference": "string",
 
       "revenue_share": "boolean",
-      "revenue_percent": "string",
-      "revenue_type": "string",
+      "revenue_percent": "string | null",
+      "revenue_type": "string | null",
 
       "dividend": "boolean",
-      "dividend_percent": "string",
-      "dividend_type": "string",
+      "dividend_percent": "string | null",
+      "dividend_type": "string | null",
 
       "warrants": "boolean",
-      "type_of_warrant": "string",
-      "price_per_warrant": "string",
-      "term_of_warrants_in_months": "string",
+      "type_of_warrant": "string | null",
+      "price_per_warrant": "string | null",
+      "term_of_warrants_in_months": "string | null",
 
       "selling_shareholders": "string",
       "min_amount_raise": "string",
