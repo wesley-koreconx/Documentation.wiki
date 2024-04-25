@@ -4298,14 +4298,14 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                | **Upload String** | **Observations** | **Regulation**          |
-| ---------------------------------------- | ----------------- | ---------------- | ----------------------- |
-| Subscription Agreement                   |                   |                  | **RegA+** and **RegCF** |
-| Subscription Monthly Recurring Agreement |                   |                  | **RegA+** and **RegCF** |
-| Warrant Agreement                        |                   |                  | **RegA+** and **RegCF** |
-| Broker-Dealer Agreement                  |                   |                  | **RegA+** and **RegCF** |
-| Escrow Agreement                         |                   |                  | **RegA+** and **RegCF** |
-| Transfer Agent Agreement                 |                   |                  | **RegA+** and **RegCF** |
+| **Label**                                | **Upload String**               | **Observations** | **Regulation**          |
+| ---------------------------------------- | ------------------------------- | ---------------- | ----------------------- |
+| Subscription Agreement                   | `odoc.subscription_agreement`   | -                | **RegA+** and **RegCF** |
+| Subscription Monthly Recurring Agreement | `odoc.subscription_monthly`     | -                | **RegA+** and **RegCF** |
+| Warrant Agreement                        | `odoc.warrant_agreement`        | -                | **RegA+** and **RegCF** |
+| Broker-Dealer Agreement                  | `odoc.broker_dealer_agreement`  | -                | **RegA+** and **RegCF** |
+| Escrow Agreement                         | `odoc.escrow_agreement`         | -                | **RegA+** and **RegCF** |
+| Transfer Agent Agreement                 | `odoc.transfer_agent_agreement` | -                | **RegA+** and **RegCF** |
 
 _does not have uploads_
 
