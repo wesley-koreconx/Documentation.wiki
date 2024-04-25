@@ -974,6 +974,7 @@ _does not have variables_
 | Any appraisals of any real property owned by the company     | `bo.appraisals_property` | -                | **RegA+** and **RegCF** |
 | Any leases for machinery or other goods or equipment         | `bo.leases_equipment`    | -                | **RegA+** and **RegCF** |
 | Any material contracts the company is a party to             | `bo.material_party`      | -                | **RegA+**               |
+| Company Logo                                                 | `bo.company_logo`        | -                | **RegCF**               |
 
 </details>
 
@@ -2593,10 +2594,10 @@ _does not have uploads_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                      | **Upload String** | **Observations**                   | **Regulation** |
-| ------------------------------------------------------------------------------ | ----------------- | ---------------------------------- | -------------- |
-| Please complete the Appendix C (download here), then attach in the field below | ``                | If `separate_bank_account` is true | **RegA+**      |
-| Please provide a copy of the loan agreement                                    | ``                | If `outstanding_loans` is true     | **RegA+**      |
+| **Label**                                                                      | **Upload String**        | **Observations**                   | **Regulation** |
+| ------------------------------------------------------------------------------ | ------------------------ | ---------------------------------- | -------------- |
+| Please complete the Appendix C (download here), then attach in the field below | `fi.appendix_c`          | If `separate_bank_account` is true | **RegA+**      |
+| Please provide a copy of the loan agreement                                    | `fi.copy_loan_agreement` | If `outstanding_loans` is true     | **RegA+**      |
 
 </details>
 
@@ -2615,13 +2616,18 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                                                                                                                | **Upload String**                | **Observations** | **Regulation** |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------- | ---------------- | -------------- |
-| Financial statements covering the prior two fiscal years of operations (if applicable)                                                                                   | `fi.statements_two_fiscal_years` | -                | **RegA+**      |
-| Any interim financial statements (monthly or quarterly)                                                                                                                  | `fi.statement_interim_financial` | -                | **RegA+**      |
-| Any letters received from accountants or previous accountants relating to financial statements or their work on the financial statements (e.g., not relating to billing) | `fi.letters_accountants`         | -                | **RegA+**      |
-| (If you intend to use forward-looking information in the OC): financial projections covering the next 12 months                                                          | `fi.projections`                 | -                | **RegA+**      |
-| “Dilution table” from your accountants, if company has sold any securities to insiders in the last 12 months                                                             | `fi.dilution_table`              | -                | **RegA+**      |
+| **Label**                                                                                                                                                                | **Upload String**                          | **Observations** | **Regulation** |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------ | ---------------- | -------------- |
+| Financial statements covering the prior two fiscal years of operations (if applicable)                                                                                   | `fi.statements_two_fiscal_years`           | -                | **RegA+**      |
+| Any interim financial statements (monthly or quarterly)                                                                                                                  | `fi.statement_interim_financial`           | -                | **RegA+**      |
+| Any letters received from accountants or previous accountants relating to financial statements or their work on the financial statements (e.g., not relating to billing) | `fi.letters_accountants`                   | -                | **RegA+**      |
+| (If you intend to use forward-looking information in the OC): financial projections covering the next 12 months                                                          | `fi.projections`                           | -                | **RegA+**      |
+| “Dilution table” from your accountants, if company has sold any securities to insiders in the last 12 months                                                             | `fi.dilution_table`                        | -                | **RegA+**      |
+| If the company has any outstanding loans from a lender, please provide a copy of the loan agreement                                                                      | `fi.outstanding_loan_agreement`            | -                | **RegCF**      |
+| Accountant reviewed or audited financial statements and report                                                                                                           | `fi.reviewed_financial_statements`         | -                | **RegCF**      |
+| Bank statements for the prior two months                                                                                                                                 | `fi.prior_two_months_statements`           | -                | **RegCF**      |
+| Completed Financial Institution Verification Release form                                                                                                                | `fi.institution_verification_release_form` | -                | **RegCF**      |
+| Federal and state tax returns from the prior tax year                                                                                                                    | `fi.prior_tax_year_returns`                | -                | **RegCF**      |
 
 </details>
 
@@ -2640,14 +2646,18 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                                    | **Upload String**           | **Observations** | **Regulation** |
-| ---------------------------------------------------------------------------- | --------------------------- | ---------------- | -------------- |
-| Current federal and state tax return transcripts                             | `fi.current_federal`        | -                | **RegA+**      |
-| Valuation report, if any was produced                                        | `fi.valuation_report`       | -                | **RegA+**      |
-| Any loan agreements the company is party to                                  | `fi.loan_agreements`        | -                | **RegA+**      |
-| Any loan applications relating to loans the company has taken or applied for | `fi.loan_applications`      | -                | **RegA+**      |
-| Any document related to liens against the company or held by the company     | `fi.docs_liens`             | -                | **RegA+**      |
-| Any documentation relating to the company's internal controls                | `fi.docs_internal_controls` | -                | **RegA+**      |
+| **Label**                                                                                                | **Upload String**           | **Observations** | **Regulation** |
+| -------------------------------------------------------------------------------------------------------- | --------------------------- | ---------------- | -------------- |
+| Current federal and state tax return transcripts                                                         | `fi.current_federal`        | -                | **RegA+**      |
+| Valuation report, if any was produced                                                                    | `fi.valuation_report`       | -                | **RegA+**      |
+| Any loan agreements the company is party to                                                              | `fi.loan_agreements`        | -                | **RegA+**      |
+| Any loan applications relating to loans the company has taken or applied for                             | `fi.loan_applications`      | -                | **RegA+**      |
+| Any document related to liens against the company or held by the company                                 | `fi.docs_liens`             | -                | **RegA+**      |
+| Any documentation relating to the company's internal controls                                            | `fi.docs_internal_controls` | -                | **RegA+**      |
+| Financial Projections (Excel file; Include growth assumptions & formulas broken out by month or quarter) | `fi.financial_projections`  | -                | **RegCF**      |
+| Auditor's “letter to management” following audit of financial statements, if applicable                  | `fi.auditor_letter`         | -                | **RegCF**      |
+| Outstanding loan agreements, if any                                                                      | `fi.outstanding_loans`      | -                | **RegCF**      |
+| Lien filing against the company or its assets, if any                                                    | `fi.lien_filing`            | -                | **RegCF**      |
 
 </details>
 
