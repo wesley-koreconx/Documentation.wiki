@@ -10,11 +10,11 @@ _If you need to get more than one file, just repeat: "&document_types[]=${file_u
 
 > **Exemple**
 >
-> listingId = `99999`
+> **listingId** = "99999"
 >
-> document_types = `['ci.certificate', 'ci.company_bylaws']`
+> **document_types** = "['ci.certificate', 'ci.company_bylaws']"
 >
-> `/api/dealroom/file-upload?source_id=99999&document_types[]=ci.certificate&document_types[]=ci.company_bylaws`
+> '/api/dealroom/file-upload?source_id=**99999**&document_types[]=**ci.certificate**&document_types[]=**ci.company_bylaws**'
 
 #### **POST**:
 
@@ -47,6 +47,48 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 > fileId = `123456`
 >
 > `api/dealroom/file-upload?source_id=99999&attachment_id=123456`
+
+---
+
+# Download Files (Endpoint)
+
+#### **GET**
+
+**query** = '?slugs[]=${'_modal-slug_'}'&files[]=${'_upload-string_'}
+
+```plaintext
+/api/dealroom/${listing_id}/download?${query}
+```
+
+> **Exemple**
+>
+> listingId = `99999`
+>
+> slugs = `['company-information']`
+>
+> files = `['ci.certificate', 'ci.company_bylaws']`
+>
+> `/api/dealroom/**99999**/download?**slugs[]=company-information&files[]=ci.certificate&files[]=ci.company_bylaws**
+
+NOTE: _This query will return a "Blob" that will have "a PDF" with the summary of the modal indicated in "slugs" and the files sent with the string mentioned in "files"_
+
+Example of code to use in FE to read the Blob:
+
+```js
+// creates the download link using the Blob returned by the API
+const url = window.URL.createObjectURL(dataResponse);
+// creates a temporary html element
+const a = document.createElement("a");
+// assigns the link created using Blob,
+a.href = url;
+// defines the name of the download.zip,
+a.download = `${zipName}.zip`;
+document.body.appendChild(a);
+// starts the download
+a.click();
+// removes the temporary html element
+document.body.removeChild(a);
+```
 
 ---
 
