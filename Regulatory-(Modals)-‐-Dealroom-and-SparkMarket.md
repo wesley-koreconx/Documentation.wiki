@@ -60,7 +60,9 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 
 #### **GET**
 
+```
 **query** = '?slugs[]=${'_modal-slug_'}'&files[]=${'_upload-string_'}
+```
 
 ```plaintext
 /api/dealroom/${listing_id}/download?${query}
@@ -78,8 +80,9 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 > /api/dealroom/99999/download?slugs[]=company-information&files[]=ci.certificate&files[]=ci.company_bylaws
 > ```
 
-**NOTE**:
-_This query will return a "Blob" that will have "a PDF" with the summary of the modal indicated in "slugs" and the files sent with the string mentioned in "files"_
+> **NOTE**:
+>
+> _This query will return a "Blob" that will have "a PDF" with the summary of the modal indicated in "slugs" and the files sent with the string mentioned in "files"_
 
 > Example of code to use in FE to read the BLOB:
 >
@@ -99,8 +102,9 @@ _This query will return a "Blob" that will have "a PDF" with the summary of the 
 > document.body.removeChild(a);
 > ```
 
-> **NOTE**
-> The "slugs" parameter is used by BE to generate the PDF of the specified modal, if you didn't want to generate this PDF, just send the empty array
+> **NOTE**:
+>
+> _The "slugs" parameter is used by BE to generate the PDF of the specified modal, if you didn't want to generate this PDF, just send the empty array_
 
 ---
 
