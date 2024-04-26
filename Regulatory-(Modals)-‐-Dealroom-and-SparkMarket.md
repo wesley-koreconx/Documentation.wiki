@@ -61,7 +61,7 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 #### **GET**
 
 ```js
-query = `?slugs[]=${modal-slug}'&files[]=${upload-string}`
+query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
 ```
 
 ```plaintext
