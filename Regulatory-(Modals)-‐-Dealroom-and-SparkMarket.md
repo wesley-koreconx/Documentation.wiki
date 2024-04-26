@@ -10,14 +10,14 @@ _If you need to get more than one file, just repeat: "&document_types[]=${file_u
 
 > **Exemple**
 >
-> ````js
-> listingId = "99999"
-> document_types = "['ci.certificate', 'ci.company_bylaws']"
+> ```js
+> listingId = "99999";
+> document_types = "['ci.certificate', 'ci.company_bylaws']";
 > ```
 >
 > ```plaintext
 > /api/dealroom/file-upload?source_id=99999&document_types[]=ci.certificate&document_types[]=ci.company_bylaws
-> ````
+> ```
 
 #### **POST**:
 
