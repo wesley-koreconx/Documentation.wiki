@@ -61,16 +61,16 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 ```
 
 > **Exemple**
-
->```js
->listingId = "99999";
->slugs = "['company-information']";
->files = "['ci.certificate', 'ci.company_bylaws']";
->```
 >
->```plaintext
->/api/dealroom/99999/download?slugs[]=company-information&files[]=ci.certificate&files[]=ci.company_bylaws
->```
+> ```js
+> listingId = "99999";
+> slugs = "['company-information']";
+> files = "['ci.certificate', 'ci.company_bylaws']";
+> ```
+>
+> ```plaintext
+> /api/dealroom/99999/download?slugs[]=company-information&files[]=ci.certificate&files[]=ci.company_bylaws
+> ```
 
 NOTE: _This query will return a "Blob" that will have "a PDF" with the summary of the modal indicated in "slugs" and the files sent with the string mentioned in "files"_
 
