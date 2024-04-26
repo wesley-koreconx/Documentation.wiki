@@ -62,13 +62,13 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 
 > **Exemple**
 
-```js
+>```js
 listingId = "99999";
 slugs = "['company-information']";
 files = "['ci.certificate', 'ci.company_bylaws']";
 ```
-
-```plaintext
+>
+>```plaintext
 /api/dealroom/99999/download?slugs[]=company-information&files[]=ci.certificate&files[]=ci.company_bylaws
 ```
 
