@@ -10,11 +10,14 @@ _If you need to get more than one file, just repeat: "&document_types[]=${file_u
 
 > **Exemple**
 >
-> **listingId** = "99999"
+> ````js
+> listingId = "99999"
+> document_types = "['ci.certificate', 'ci.company_bylaws']"
 >
-> **document_types** = "['ci.certificate', 'ci.company_bylaws']"
 >
-> '/api/dealroom/file-upload?source_id=**99999**&document_types[]=**ci.certificate**&document_types[]=**ci.company_bylaws**'
+> ```plaintext
+> /api/dealroom/file-upload?source_id=99999&document_types[]=ci.certificate&document_types[]=ci.company_bylaws
+> ````
 
 #### **POST**:
 
@@ -42,11 +45,14 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 
 > **Exemple**
 >
-> listingId = `99999`
+> ```js
+> listingId = "99999";
+> fileId = "123456";
+> ```
 >
-> fileId = `123456`
->
+> ```plaintext
 > `api/dealroom/file-upload?source_id=99999&attachment_id=123456`
+> ```
 
 ---
 
