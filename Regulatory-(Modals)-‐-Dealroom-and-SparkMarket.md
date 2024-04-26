@@ -72,11 +72,11 @@ api/dealroom/file-upload?source_id=${listingId}&attachment_id=${fileId}
 
 NOTE: _This query will return a "Blob" that will have "a PDF" with the summary of the modal indicated in "slugs" and the files sent with the string mentioned in "files"_
 
-Example of code to use in FE to read the Blob:
+> Example of code to use in FE to read the Blob:
 
 ```js
 // creates the download link using the Blob returned by the API
-const url = window.URL.createObjectURL(dataResponse);
+const url = window.URL.createObjectURL(BLOB);
 // creates a temporary html element
 const a = document.createElement("a");
 // assigns the link created using Blob,
