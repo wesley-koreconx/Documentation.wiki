@@ -116,6 +116,10 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
 
 ### Details (Tab)
 
+> **Note**:
+>
+> _In regulatory we are using only 1 request, "Details", the other requests "Media and Address" and "Operation" are no longer used here._
+
 <details open>
 <summary>Request and Response (Integration API)</summary>
 
@@ -194,7 +198,31 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "tax_identification_number": "string | null", // transfer agent section company information modal
   "isin_number": "string | null", // transfer agent section company information modal
   "cusip_number": "string | null", // transfer agent section company information modal
-  "private_company_stock_symbol": "string" // transfer agent section company information modal
+  "private_company_stock_symbol": "string", // transfer agent section company information modal
+
+  "social_medias": {
+    "social_linkedin": "string | null",
+    "social_twitter": "string | null",
+    "social_facebook": "string | null",
+    "social_web_site": "string | null",
+    "social_google": "string | null" // Is not being displayed (no longer used)
+  },
+  "operation": {
+    "registered_in_state_operated": "boolean",
+    "required_registration_in_county_municipality": "boolean",
+    "company_registered": "string",
+    "merged_with_another_company": "boolean",
+    "non_surviving_merged_company_name": "string",
+    "bankruptcy_history": "boolean",
+    "affiliated_with_another_business_entity": "boolean",
+    "controlling_owners_control_other_companies": "boolean",
+    "common_subsidiary_of_another_entity": "boolean",
+    "has_subsidiaries": "boolean",
+    "subsidiaries_list": "string",
+    "necessary_permits_for_business_operation": "string",
+    "permit_issuing_level": "boolean | null",
+    "have_permits": "boolean | null"
+  }
 }
 ```
 
@@ -272,7 +300,31 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "tax_identification_number": "string | null", // transfer agent section company information modal
   "isin_number": "string | null", // transfer agent section company information modal
   "cusip_number": "string | null", // transfer agent section company information modal
-  "private_company_stock_symbol": "string" // transfer agent section company information modal
+  "private_company_stock_symbol": "string", // transfer agent section company information modal
+
+  // "social_medias": { // I'm checking the possibility of POST also following the pattern of "using a social_medias obj" to standardize requests
+  "social_linkedin": "string | null",
+  "social_twitter": "string | null",
+  "social_facebook": "string | null",
+  "social_web_site": "string | null",
+  "social_google": "string | null" // Is not being displayed (no longer used)
+  // },
+  "operation": {
+    "registered_in_state_operated": "boolean",
+    "required_registration_in_county_municipality": "boolean",
+    "company_registered": "string",
+    "merged_with_another_company": "boolean",
+    "non_surviving_merged_company_name": "string",
+    "bankruptcy_history": "boolean",
+    "affiliated_with_another_business_entity": "boolean",
+    "controlling_owners_control_other_companies": "boolean",
+    "common_subsidiary_of_another_entity": "boolean",
+    "has_subsidiaries": "boolean",
+    "subsidiaries_list": "string",
+    "necessary_permits_for_business_operation": "string",
+    "permit_issuing_level": "boolean | null",
+    "have_permits": "boolean | null"
+  }
 }
 ```
 
@@ -348,7 +400,11 @@ _does not have uploads_
 
 ### Social Media (Tab) // Media and Address
 
-<details open>
+> **Note**:
+>
+> _In regulatory we are using only 1 request, "Details", the other requests "Media and Address" and "Operation" are no longer used here._
+
+<details>
 <summary>Request and Response (Integration API)</summary>
 
 #### **GET**:
@@ -361,11 +417,11 @@ _does not have uploads_
 
 ```json
 {
-  "company_linkedin": "string | null",
-  "company_twitter": "string | null",
-  "company_facebook": "string | null",
-  "company_web_site": "string | null",
-  "company_google": "string | null" // Is not being displayed (no longer used)
+  "sociallinkedin": "string | null",
+  "social_twitter": "string | null",
+  "social_facebook": "string | null",
+  "social_web_site": "string | null",
+  "social_google": "string | null" // Is not being displayed (no longer used)
 }
 ```
 
@@ -379,11 +435,11 @@ _does not have uploads_
 
 ```json
 {
-  "company_linkedin": "string | null",
-  "company_twitter": "string | null",
-  "company_facebook": "string | null",
-  "company_web_site": "string | null",
-  "company_google": "string | null" // Is not being displayed (no longer used)
+  "social_linkedin": "string | null",
+  "social_twitter": "string | null",
+  "social_facebook": "string | null",
+  "social_web_site": "string | null",
+  "social_google": "string | null" // Is not being displayed (no longer used)
 }
 ```
 
@@ -396,12 +452,12 @@ _does not have uploads_
 
 ![legal-section--company-information--social-media--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/3d9268da-7e30-47d8-bdb9-0ccf6b547f12)
 
-| **Label**   | **Variable**       | **Observations** | **Regulation** |
-| ----------- | ------------------ | ---------------- | -------------- |
-| LinkedIn    | `company_linkedin` | -                | **RegA+**      |
-| Twitter     | `company_twitter`  | -                | **RegA+**      |
-| Facebook    | `company_facebook` | -                | **RegA+**      |
-| Company Web | `company_web_site` | -                | **RegA+**      |
+| **Label**   | **Variable**      | **Observations** | **Regulation**          |
+| ----------- | ----------------- | ---------------- | ----------------------- |
+| LinkedIn    | `social_linkedin` | -                | **RegA+** and **RegCF** |
+| Twitter     | `social_twitter`  | -                | **RegA+** and **RegCF** |
+| Facebook    | `social_facebook` | -                | **RegA+** and **RegCF** |
+| Company Web | `social_web_site` | -                | **RegA+** and **RegCF** |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
@@ -414,7 +470,11 @@ _does not have uploads_
 
 ### Operation (Tab)
 
-<details open>
+> **Note**:
+>
+> _In regulatory we are using only 1 request, "Details", the other requests "Media and Address" and "Operation" are no longer used here._
+
+<details>
 <summary>Request and Response (Integration API)</summary>
 
 #### **GET**:
