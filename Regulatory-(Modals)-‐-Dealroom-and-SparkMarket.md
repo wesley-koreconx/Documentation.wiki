@@ -141,20 +141,20 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "first_contact_position": "string",
 
   // "same_person_for_sec": "boolean", // local variable to toggle inputs (does not exist in the request)
-  "second_contact_first_name": "string",
+  "second_contact_first_name": "string | null",
   "second_contact_middle_name": "string | null",
-  "second_contact_last_name": "string",
-  "second_contact_email": "string",
-  "second_contact_mobile": "string",
-  "second_contact_position": "string",
+  "second_contact_last_name": "string | null",
+  "second_contact_email": "string | null",
+  "second_contact_mobile": "string | null",
+  "second_contact_position": "string | null",
 
   // "additional_person_for_sec": "boolean", // local variable to toggle inputs (does not exist in the request)
-  "third_contact_first_name": "string",
+  "third_contact_first_name": "string | null",
   "third_contact_middle_name": "string | null",
-  "third_contact_last_name": "string",
-  "third_contact_email": "string",
-  "third_contact_mobile": "string",
-  "third_contact_position": "string",
+  "third_contact_last_name": "string | null",
+  "third_contact_email": "string | null",
+  "third_contact_mobile": "string | null",
+  "third_contact_position": "string | null",
 
   "legal_entity": "string",
   "company_name": "string",
@@ -244,20 +244,20 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "first_contact_position": "string",
 
   // "same_person_for_sec": "boolean", // local variable to toggle inputs (does not exist in the request)
-  "second_contact_first_name": "string",
+  "second_contact_first_name": "string | null",
   "second_contact_middle_name": "string | null",
-  "second_contact_last_name": "string",
-  "second_contact_email": "string",
-  "second_contact_mobile": "string",
-  "second_contact_position": "string",
+  "second_contact_last_name": "string | null",
+  "second_contact_email": "string | null",
+  "second_contact_mobile": "string | null",
+  "second_contact_position": "string | null",
 
   // "additional_person_for_sec": "boolean", // local variable to toggle inputs (does not exist in the request)
-  "third_contact_first_name": "string",
+  "third_contact_first_name": "string | null",
   "third_contact_middle_name": "string | null",
-  "third_contact_last_name": "string",
-  "third_contact_email": "string",
-  "third_contact_mobile": "string",
-  "third_contact_position": "string",
+  "third_contact_last_name": "string | null",
+  "third_contact_email": "string | null",
+  "third_contact_mobile": "string | null",
+  "third_contact_position": "string | null",
 
   "legal_entity": "string",
   "company_name": "string",
