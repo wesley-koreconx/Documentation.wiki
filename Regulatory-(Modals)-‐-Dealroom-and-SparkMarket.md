@@ -201,11 +201,11 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "private_company_stock_symbol": "string", // transfer agent section company information modal
 
   "social_medias": {
-    "social_linkedin": "string | null",
-    "social_twitter": "string | null",
-    "social_facebook": "string | null",
-    "social_web_site": "string | null",
-    "social_google": "string | null" // Is not being displayed (no longer used)
+    "company_linkedin": "string | null",
+    "company_twitter": "string | null",
+    "company_facebook": "string | null",
+    "company_web_site": "string | null",
+    "company_google": "string | null" // Is not being displayed (no longer used)
   },
   "operation": {
     "registered_in_state_operated": "boolean",
@@ -302,13 +302,13 @@ query = `?slugs[]=${modal_slug}'&files[]=${upload_string}`;
   "cusip_number": "string | null", // transfer agent section company information modal
   "private_company_stock_symbol": "string", // transfer agent section company information modal
 
-  // "social_medias": { // I'm checking the possibility of POST also following the pattern of "using a social_medias obj" to standardize requests
-  "social_linkedin": "string | null",
-  "social_twitter": "string | null",
-  "social_facebook": "string | null",
-  "social_web_site": "string | null",
-  "social_google": "string | null" // Is not being displayed (no longer used)
-  // },
+  "social_medias": {
+    "company_linkedin": "string | null",
+    "company_twitter": "string | null",
+    "company_facebook": "string | null",
+    "company_web_site": "string | null",
+    "company_google": "string | null" // Is not being displayed (no longer used)
+  },
   "operation": {
     "registered_in_state_operated": "boolean",
     "required_registration_in_county_municipality": "boolean",
@@ -417,11 +417,11 @@ _does not have uploads_
 
 ```json
 {
-  "sociallinkedin": "string | null",
-  "social_twitter": "string | null",
-  "social_facebook": "string | null",
-  "social_web_site": "string | null",
-  "social_google": "string | null" // Is not being displayed (no longer used)
+  "company_linkedin": "string | null",
+  "company_twitter": "string | null",
+  "company_facebook": "string | null",
+  "company_web_site": "string | null",
+  "company_google": "string | null" // Is not being displayed (no longer used)
 }
 ```
 
@@ -435,11 +435,11 @@ _does not have uploads_
 
 ```json
 {
-  "social_linkedin": "string | null",
-  "social_twitter": "string | null",
-  "social_facebook": "string | null",
-  "social_web_site": "string | null",
-  "social_google": "string | null" // Is not being displayed (no longer used)
+  "company_linkedin": "string | null",
+  "company_twitter": "string | null",
+  "company_facebook": "string | null",
+  "company_web_site": "string | null",
+  "company_google": "string | null" // Is not being displayed (no longer used)
 }
 ```
 
@@ -452,12 +452,13 @@ _does not have uploads_
 
 ![legal-section--company-information--social-media--rega](https://github.com/wesley-koreconx/Documentation/assets/113906987/3d9268da-7e30-47d8-bdb9-0ccf6b547f12)
 
-| **Label**   | **Variable**      | **Observations** | **Regulation**          |
-| ----------- | ----------------- | ---------------- | ----------------------- |
-| LinkedIn    | `social_linkedin` | -                | **RegA+** and **RegCF** |
-| Twitter     | `social_twitter`  | -                | **RegA+** and **RegCF** |
-| Facebook    | `social_facebook` | -                | **RegA+** and **RegCF** |
-| Company Web | `social_web_site` | -                | **RegA+** and **RegCF** |
+| **Label**   | **Variable**       | **Observations** | **Regulation**          |
+| ----------- | ------------------ | ---------------- | ----------------------- |
+| LinkedIn    | `company_linkedin` | -                | **RegA+** and **RegCF** |
+| Twitter     | `company_twitter`  | -                | **RegA+** and **RegCF** |
+| Facebook    | `company_facebook` | -                | **RegA+** and **RegCF** |
+| Google      | `company_google`   | -                | **RegA+** and **RegCF** |
+| Company Web | `company_web_site` | -                | **RegA+** and **RegCF** |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
