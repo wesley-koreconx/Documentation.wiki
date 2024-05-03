@@ -2423,7 +2423,7 @@ _does not have variables_
       "email_address": "string",
       "mobile_number": "string",
       "details": {
-        "confirmed_the_accountant_is_registered_with_the_pcaob": "boolean",
+        "accounting_standards_delay_election": "boolean",
         "delay_adoption_of_certain_accounting_standards": "boolean"
       },
       "financial_statements": {
@@ -2524,7 +2524,7 @@ _does not have variables_
     "email_address": "string",
     "mobile_number": "string",
     "details": {
-      "confirmed_the_accountant_is_registered_with_the_pcaob": "boolean",
+      "accounting_standards_delay_election": "boolean",
       "delay_adoption_of_certain_accounting_standards": "boolean"
     },
     "financial_statements": {
@@ -2623,7 +2623,7 @@ _does not have variables_
 | Last Name                                                                                                                                                     | `last_name`                                                          | -                                                         | **RegA+** and **RegCF** |
 | Email Address                                                                                                                                                 | `email_address`                                                      | -                                                         | **RegA+** and **RegCF** |
 | Mobile Number                                                                                                                                                 | `mobile_number`                                                      | -                                                         | **RegA+** and **RegCF** |
-| Do you want to make your one-time election to delay adoption of certain accounting standards as directed by Section 404(b) of the Sarbanes Oxley Act of 2002? | `details.confirmed_the_accountant_is_registered_with_the_pcaob`      | Options: `Yes` or `No`                                    | **RegA+**               |
+| Do you want to make your one-time election to delay adoption of certain accounting standards as directed by Section 404(b) of the Sarbanes Oxley Act of 2002? | `details.accounting_standards_delay_election`                        | Options: `Yes` or `No`                                    | **RegA+**               |
 | If you are planning to list on a national securities exchange following the offering, have you confirmed the accountant is registered with the PCAOB?         | `details.delay_adoption_of_certain_accounting_standards`             | Options: `Yes` or `No`                                    | **RegA+**               |
 | What is the end date of the period covered by the financial statements you will be providing to investors?                                                    | `financial_statements.financial_statements_end_date`                 | -                                                         | **RegA+** and **RegCF** |
 | Have any material changes to the financial condition of the company occurred since the end dates of the financial statements?                                 | `financial_statements.financial_condition_changes`                   | Options: `Yes` or `No`                                    | **RegA+**               |
