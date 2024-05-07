@@ -1614,13 +1614,20 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label**                                                               | **Upload String**                  | **Observations** | **Regulation** |
-| ----------------------------------------------------------------------- | ---------------------------------- | ---------------- | -------------- |
-| Current organizational chart of the company                             | `pbc.org_chart`                    | -                | **RegA+**      |
-| Any employment agreements with Key Employees or Control Persons         | `pbc.agreements_employees_cp`      | -                | **RegA+**      |
-| Any non-compete agreements with Key Employees or Control Persons        | `pbc.non_agreements_employees_cp`  | -                | **RegA+**      |
-| Any written employment policies or employee handbooks                   | `pbc.employment_policies_handbook` | -                | **RegA+**      |
-| All promotional or offering materials to be made available to investors | `pbc.promotional_material`         | -                | **RegA+**      |
+| **Label**                                                                                                                                                                  | **Upload String**                     | **Observations** | **Regulation**          |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- | ---------------- | ----------------------- |
+| Current organizational chart of the company                                                                                                                                | `pbc.org_chart`                       | -                | **RegA+**               |
+| Any employment agreements with Key Employees or Control Persons                                                                                                            | `pbc.agreements_employees_cp`         | -                | **RegA+**               |
+| Any non-compete agreements with Key Employees or Control Persons                                                                                                           | `pbc.non_agreements_employees_cp`     | -                | **RegA+**               |
+| Any written employment policies or employee handbooks                                                                                                                      | `pbc.employment_policies_handbook`    | -                | **RegA+** and **RegCF** |
+| All promotional or offering materials to be made available to investors                                                                                                    | `pbc.promotional_material`            | -                | **RegA+**               |
+| Employment agreements with officers and significant employees                                                                                                              | `pbc.employment_agreements`           | -                | **RegCF**               |
+| Invention assignment agreements with officers and significant employees                                                                                                    | `pbc.invention_assignment_agreements` | -                | **RegCF**               |
+| Advisor agreements                                                                                                                                                         | `pbc.advisor_agreements`              | -                | **RegCF**               |
+| Completed Higher Education Verification forms                                                                                                                              | `pbc.higher_education_verification`   | -                | **RegCF**               |
+| Completed Prior Employment Verification forms                                                                                                                              | `pbc.prior_employment_verification`   | -                | **RegCF**               |
+| Completed biographical statements for each executive officer, director, significant employees, as well as any person nominated to become and executive officer or director | `pbc.biographical_statements`         | -                | **RegCF**               |
+| Completed CrowdCheck Bad Actor Affirmation and Certification form                                                                                                          | `pbc.crowdcheck_certification`        | -                | **RegCF**               |
 
 </details>
 
