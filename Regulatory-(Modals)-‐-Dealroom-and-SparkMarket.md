@@ -1940,7 +1940,7 @@ _does not have variables_
 
       // data provided by an endpoint external to the regulatory
       // endpoint: "/api/dealroom/draft-pending/offering-details/tiers/${listing_id}"
-      "investor_perk_tiers": [
+      "tiers_list_arr": [
         {
           "id": "number",
           "tier_number": "string",
@@ -1953,7 +1953,7 @@ _does not have variables_
           "tier_value_2": "string",
           "tier_custom": "string",
         },
-      ],
+      ], // internal data used by pinia
 
       "offer_open_duration": "string",
       "authorized_current_offering_radio": "boolean",
@@ -1965,9 +1965,6 @@ _does not have variables_
       ],
       "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
 
-      // "offering_convertible_debt": "boolean" // REMOVED FROM LAYOUT
-      // "conversion_to_equity_terms": "string" // REMOVED FROM LAYOUT
-
       // RegCF
       "concurrent_raising": "boolean",
       "concurrent_raising_terms": "boolean",
@@ -1976,22 +1973,12 @@ _does not have variables_
       "oversubscription_limit": "string",
       "broker_portal_payment": "boolean",
       "broker_portal_shares": "boolean",
-      // *** rename this variables in Dealroom ***
-      // "is_concurrent_capital_raising": "boolean", //
-      // "different_terms_in_concurrent_raising": "boolean",
-      // "accept_oversubsriptions": "boolean",
-      // "amount_limit": "string",
-      // "broker_or_platform_chosen": "boolean",
-      // "chosen_broker_or_platform": "string",
-      // "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
-      // "bd_receiving_shares": "boolean",
-      // *** rename this variables in Dealroom ***
     },
     "proceeds": {
       "securities_pricing_or_interest_rate": "string",
-      "pricing_decision_source": "boolean", // Options: ['Internally', 'Valuation Service']
-      "pricing_decision_source_description": "string", // if check 'Internally'
-      "provide_report_or_link_to_report": "string", // if "Valuation Service"
+      "pricing_decision_source": "boolean", // Options: ['internally', 'valuation_service']
+      "pricing_decision_source_description": "string", // if check 'internally'
+      "provide_report_or_link_to_report": "string", // if "valuation_service"
       "detailed_use_of_proceeds": "string",
       "proceeds_for_officers_or_affiliate_securities": "boolean",
       "debt_payment_details": "string",
@@ -2084,7 +2071,7 @@ _does not have variables_
 
     // data provided by an endpoint external to the regulatory
     // endpoint: "/api/dealroom/draft-pending/offering-details/tiers/${listing_id}"
-    "investor_perk_tiers": [
+    "tiers_list_arr": [
       {
         "id": "number",
         "tier_number": "string",
@@ -2095,7 +2082,7 @@ _does not have variables_
         "tier_specify": "string",
         "tier_value": "string"
       },
-    ],
+    ], // internal data used by pinia
 
     "offer_open_duration": "string",
     "authorized_current_offering_radio": "boolean",
@@ -2106,9 +2093,6 @@ _does not have variables_
       },
     ],
     "equity_terms_conversion": "string", // << if check 'Convertible Debt' (checkbox option)
-
-    // "offering_convertible_debt": "boolean" // REMOVED FROM LAYOUT
-    // "conversion_to_equity_terms": "string" // REMOVED FROM LAYOUT
 
     // RegCF
     "concurrent_raising": "boolean",
@@ -2131,9 +2115,9 @@ _does not have variables_
   },
   "proceeds": {
     "securities_pricing_or_interest_rate": "string",
-    "pricing_decision_source": "boolean", // Options: ['Internally', 'Valuation Service']
-    "pricing_decision_source_description": "string", // if check 'Internally'
-    "provide_report_or_link_to_report": "string", // if "Valuation Service"
+    "pricing_decision_source": "boolean", // Options: ['internally', 'valuation_service']
+    "pricing_decision_source_description": "string", // if check 'internally'
+    "provide_report_or_link_to_report": "string", // if "valuation_service"
     "detailed_use_of_proceeds": "string",
     "proceeds_for_officers_or_affiliate_securities": "boolean",
     "debt_payment_details": "string",
@@ -2220,7 +2204,7 @@ _does not have variables_
 | If both the company and existing shareholders are selling shares, give the amounts of shares that will be sold by each                                               | `share_sales_info`                  | -                                                                                                                                                           | **RegA+**               |
 | Identify any selling shareholders and give the amount of shares s/he will own before and after the Offering                                                          | `selling_shareholders_info`         | -                                                                                                                                                           | **RegA+**               |
 | Is the company offering Perks to investors? If yes describe what the perks are and tiers if any:                                                                     | `offering_perks_radio`              | Options: `Yes` or `No`                                                                                                                                      | **RegA+**               |
-| Tiers cards:                                                                                                                                                         | `investor_perk_tiers`               | If `offering_perks_radio` is true                                                                                                                           | **RegA+**               |
+| Tiers cards _(variable used "locally", not necessary in the request)_                                                                                                | `tiers_list_arr`                    | If `offering_perks_radio` is true, internal variable for Pinia control                                                                                      | **RegA+**               |
 | How long do you intend to keep the offer open?                                                                                                                       | `offer_open_duration`               | -                                                                                                                                                           | **RegA+** and **RegCF** |
 | Has your board of directors and shareholders authorized the current offering?                                                                                        | `authorized_current_offering_radio` | Options: `Yes` or `No`                                                                                                                                      | **RegA+**               |
 | What type of securities are you offering?                                                                                                                            | `securities_offering_type`          | Checkbox options: `Common`, `Preferred`, `Franctional`, `Security Token`, `Digital Securities`, `NFT`, `Stable Coin`,`Straight Debt` or `Convertible Debt ` | **RegA+** and **RegCF** |
@@ -2230,7 +2214,7 @@ _does not have variables_
 | What are the terms of the conversion to equity or ownership status?                                                                                                  | `conversion_terms`                  | -                                                                                                                                                           | **RegCF**               |
 | Will you accept oversubscriptions?                                                                                                                                   | `accept_oversubscriptions`          | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
 | Up to what amount?                                                                                                                                                   | `oversubscription_limit`            | -                                                                                                                                                           | **RegCF**               |
-| How much will you pay the broker or funding portal (i.e., the commission or fixed fee)?                                                                              | `broker_portal_payment`             | Options: `commission` (Commission (4%)) or `fixed_f_ee` (Fixed Fee ($15,000 USD))                                                                           | **RegCF**               |
+| How much will you pay the broker or funding portal (i.e., the commission or fixed fee)?                                                                              | `broker_portal_payment`             | Options: `commission` (Commission (4%)) or `fixed_fee` (Fixed Fee ($15,000 USD))                                                                            | **RegCF**               |
 | Will the broker or funding portal be receiving shares as well?                                                                                                       | `broker_portal_shares`              | Options: `Yes` or `No`                                                                                                                                      | **RegCF**               |
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
@@ -2253,9 +2237,9 @@ _does not have variables_
 | **Label**                                                                                                                                                                                                                                 | **Variable**                                    | **Observations**                                                                  | **Regulation**          |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------- |
 | How will your securities be priced, or what interest rate will the securities bear?                                                                                                                                                       | `securities_pricing_or_interest_rate`           |                                                                                   | **RegA+** and **RegCF** |
-| Did you decide the price or interest rate internally, or did you use a valuation service?                                                                                                                                                 | `pricing_decision_source`                       | Options: `Internally` or `Valuation Service`                                      | **RegA+** and **RegCF** |
-| Please explain how the valuation was reached. Did it depend on internal projections of cashflow, analysis of comparable companies, or some other method? Share the method you used and the calculations you made to reach this valuation. | `pricing_decision_source_description`           | If `pricing_decision_source` is`Internally`                                       | **RegA+** and **RegCF** |
-| Please provide their report or a link to their report.                                                                                                                                                                                    | `provide_report_or_link_to_report`              | If `pricing_decision_source` is`Valuation Service`                                | **RegA+** and **RegCF** |
+| Did you decide the price or interest rate internally, or did you use a valuation service?                                                                                                                                                 | `pricing_decision_source`                       | Options: `internally`(Internally) or `valuation_service` (Valuation Service)      | **RegA+** and **RegCF** |
+| Please explain how the valuation was reached. Did it depend on internal projections of cashflow, analysis of comparable companies, or some other method? Share the method you used and the calculations you made to reach this valuation. | `pricing_decision_source_description`           | If `pricing_decision_source` is`internally`                                       | **RegA+** and **RegCF** |
+| Please provide their report or a link to their report.                                                                                                                                                                                    | `provide_report_or_link_to_report`              | If `pricing_decision_source` is`valuation_service`                                | **RegA+** and **RegCF** |
 | Please detail your use of proceeds (starting with the amount company will receive after paying commission and the costs of the offering). Be specific.                                                                                    | `detailed_use_of_proceeds`                      | -                                                                                 | **RegA+** and **RegCF** |
 | Will any of the proceeds be used to make payments (including salary) to officers or directors, or to acquire securities previously issued to affiliates of the company?                                                                   | `proceeds_for_officers_or_affiliate_securities` | Options: `Yes` or `No`                                                            | **RegA+** and **RegCF** |
 | Any portion of the proceeds will be used to pay off debt, please give details of the debt (amount, interest rate, date incurred, what debt was used for).                                                                                 | `debt_payment_details`                          | If `proceeds_for_officers_or_affiliate_securities`is true                         | **RegA+** and **RegCF** |
@@ -2268,7 +2252,7 @@ _does not have variables_
 
 | **Label**                                                                                   | **Upload String**             | **Observations**                                    | **Regulation** |
 | ------------------------------------------------------------------------------------------- | ----------------------------- | --------------------------------------------------- | -------------- |
-| Please provide their report or a link to their report.                                      | `co.valuation_service_report` | If `pricing_decision_source` is `Valuation Service` | **RegA+**      |
+| Please provide their report or a link to their report.                                      | `co.valuation_service_report` | If `pricing_decision_source` is `valuation_service` | **RegA+**      |
 | Please provide the minutes from the board meeting(s) and shareholder consent (if required). | `co.minutes_board_meeting`    | If `current_offering_authorized` is true            | **RegCF**      |
 
 </details>
