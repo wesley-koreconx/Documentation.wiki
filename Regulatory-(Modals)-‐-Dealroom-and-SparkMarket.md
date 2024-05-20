@@ -1968,7 +1968,7 @@ _does not have variables_
       // RegCF
       "concurrent_raising": "boolean",
       "concurrent_raising_terms": "boolean",
-      "conversion_terms": "string",
+      "conversion_terms": "string | null",
       "accept_oversubscriptions": "boolean",
       "oversubscription_limit": "string",
       "broker_portal_payment": "boolean",
@@ -2097,21 +2097,11 @@ _does not have variables_
     // RegCF
     "concurrent_raising": "boolean",
     "concurrent_raising_terms": "boolean",
-    "conversion_terms": "string",
+    "conversion_terms": "string | null",
     "accept_oversubscriptions": "boolean",
     "oversubscription_limit": "string",
     "broker_portal_payment": "boolean",
     "broker_portal_shares": "boolean",
-    // *** rename this variables in Dealroom ***
-    // "is_concurrent_capital_raising": "boolean", //
-    // "different_terms_in_concurrent_raising": "boolean",
-    // "accept_oversubsriptions": "boolean",
-    // "amount_limit": "string",
-    // "broker_or_platform_chosen": "boolean",
-    // "chosen_broker_or_platform": "string",
-    // "bd_or_portal_fee": "string", // needs to be fixed in Dealroom
-    // "bd_receiving_shares": "boolean",
-    // *** rename this variables in Dealroom ***
   },
   "proceeds": {
     "securities_pricing_or_interest_rate": "string",
@@ -3939,7 +3929,25 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 #### **Payload**:
 
 ```json
-{}
+{
+  "tax_identification_number_does_not_apply": "boolean",
+  "tax_identification_number_does_not_apply_justification": "string | null",
+
+  "certificate_of_formation_does_not_apply": "boolean",
+  "certificate_of_formation_does_not_apply_justification": "string | null",
+
+  "corporate_resolutions_does_not_apply": "boolean",
+  "corporate_resolutions_does_not_apply_justification": "string | null",
+
+  "partnership_agreement_does_not_apply": "boolean",
+  "partnership_agreement_does_not_apply_justification": "string | null",
+
+  "list_of_beneficial_owners_does_not_apply": "boolean",
+  "list_of_beneficial_owners_does_not_apply_justification": "string | null",
+
+  "list_of_affiliates_does_not_apply": "boolean",
+  "list_of_affiliates_does_not_apply_justification": "string | null"
+}
 ```
 
 #### **POST**:
@@ -3984,7 +3992,55 @@ _does not have uploads_
 
 ### Documents 2 (Tab)
 
-Same request used in [Company Information](#company-information-modal-2) from "Auditor Section > Company Information > Documents 1"
+<details open>
+<summary>Request and Response (Integration API)</summary>
+
+#### **GET**:
+
+```plaintext
+
+```
+
+#### **Payload**:
+
+```json
+{
+  "pep_disclosures_does_not_apply": "boolean",
+  "pep_disclosures_does_not_apply_justification": "string | null",
+
+  "aml_policy_statement_does_not_apply": "boolean",
+  "aml_policy_statement_does_not_apply_justification": "string | null",
+
+  "previous_offering_filing_does_not_apply": "boolean",
+  "previous_offering_filing_does_not_apply_justification": "string | null",
+
+  "private_placement_memorandum_does_not_apply": "boolean",
+  "private_placement_memorandum_does_not_apply_justification": "string | null",
+
+  "list_of_material_third_party_service_providers_does_not_apply": "boolean",
+  "list_of_material_third_party_service_providers_does_not_apply_justification": "string | null",
+
+  "information_on_any_pending_or_recent_legal_does_not_apply": "boolean",
+  "information_on_any_pending_or_recent_legal_does_not_apply_justification": "string | null",
+
+  "information_on_any_recent_and_or_pending_does_not_apply": "boolean",
+  "information_on_any_recent_and_or_pending_does_not_apply_justification": "string | null"
+}
+```
+
+#### **POST**:
+
+```plaintext
+
+```
+
+#### **Payload**:
+
+```json
+{}
+```
+
+</details>
 
 <details open>
 <summary>Labels and Variables</summary>
