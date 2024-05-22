@@ -4069,7 +4069,7 @@ _does not have uploads_
 
 ### Documents 2 (Tab)
 
-Same request used in [CapTable Overview](#company-information-modal-2) from "Legal Section > Company Information > CapTable Overview"
+Same request used in [Company Information](#company-information-modal-2) from "Transfer Agent Section > Company Information > Documents 1"
 
 <details open>
 <summary>Labels and Variables</summary>
