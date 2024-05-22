@@ -3153,7 +3153,9 @@ _does not have variables_
 
 ---
 
-# Payment Processing Requirements (Section) !!NOT INTEGRATED YET!!
+# Payment Processing Requirements (Section)
+
+> !!NOT INTEGRATED YET!!
 
 ![payment-processing-requirements-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/5906042b-3ab2-4faa-8e3f-d3d161da8161)
 
@@ -3909,7 +3911,9 @@ _does not have uploads_
 
 ![regulatory-auditor-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/89af0202-8838-45e3-9dde-31b368f0f8e3)
 
-## Company Information (Modal) !!NOT INTEGRATED YET!!
+## Company Information (Modal)
+
+> !!NOT INTEGRATED YET!!
 
 ### CapTable Overview (Tab)
 
@@ -3991,6 +3995,8 @@ _does not have uploads_
 </details>
 
 ### Documents 2 (Tab)
+
+Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Section > Company Information > CapTable Overview"
 
 <details open>
 <summary>Request and Response (Integration API)</summary>
@@ -4225,7 +4231,9 @@ _does not have uploads_
 
 ![regulatory-broker-dealer-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/48c12062-44b6-475b-8115-8c405d72a0cb)
 
-## Company Information (Modal) !!NOT INTEGRATED YET!!
+## Company Information (Modal)
+
+> !!NOT INTEGRATED YET!!
 
 ### CapTable Overview (Tab)
 
@@ -4514,7 +4522,9 @@ _does not have uploads_
 
 ---
 
-# SEC Fillings (Section) !!NOT INTEGRATED YET!!
+# SEC Fillings (Section)
+
+> !!NOT INTEGRATED YET!!
 
 ![sec-filings-section](https://github.com/wesley-koreconx/Documentation/assets/113906987/d1165cde-8ac3-44cf-b89f-cc42fdfb572a)
 
