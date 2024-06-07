@@ -1190,8 +1190,10 @@ _does not have variables_
           ]
         }
       ],
-      "any_bad_actor_events": "boolean",
       "any_significant_employees_related_with_bankrupt": "boolean",
+
+      //RegA
+      "any_bad_actor_events": "boolean",
       "has_change_management_plans": "boolean",
       "change_management_plans": "string",
       "has_employment_agreements_with_significant_employees": "boolean",
@@ -1348,8 +1350,10 @@ _does not have variables_
           ],
         },
       ],
-      "any_bad_actor_events": "boolean",
       "any_significant_employees_related_with_bankrupt": "boolean",
+
+      // RegA
+      "any_bad_actor_events": "boolean",
       "has_change_management_plans": "boolean",
       "change_management_plans": "string",
       "has_employment_agreements_with_significant_employees": "boolean",
@@ -3935,66 +3939,10 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 ```json
 {
   "data": {
+    "id": "number",
+    "tbllisting_id": "string",
     "documents": {
-      "documents_1": {
-        "tax_identification_number_does_not_apply": "boolean",
-        "tax_identification_number_does_not_apply_justification": "string | null",
-
-        "certificate_of_formation_does_not_apply": "boolean",
-        "certificate_of_formation_does_not_apply_justification": "string | null",
-
-        "corporate_resolutions_does_not_apply": "boolean",
-        "corporate_resolutions_does_not_apply_justification": "string | null",
-
-        "partnership_agreement_does_not_apply": "boolean",
-        "partnership_agreement_does_not_apply_justification": "string | null",
-
-        "list_of_beneficial_owners_does_not_apply": "boolean",
-        "list_of_beneficial_owners_does_not_apply_justification": "string | null",
-
-        "list_of_affiliates_does_not_apply": "boolean",
-        "list_of_affiliates_does_not_apply_justification": "string | null"
-      },
-      "documents_2": {
-        "pep_disclosures_does_not_apply": "boolean",
-        "pep_disclosures_does_not_apply_justification": "string | null",
-
-        "aml_policy_statement_does_not_apply": "boolean",
-        "aml_policy_statement_does_not_apply_justification": "string | null",
-
-        "previous_offering_filing_does_not_apply": "boolean",
-        "previous_offering_filing_does_not_apply_justification": "string | null",
-
-        "private_placement_memorandum_does_not_apply": "boolean",
-        "private_placement_memorandum_does_not_apply_justification": "string | null",
-
-        "list_of_material_third_party_service_providers_does_not_apply": "boolean",
-        "list_of_material_third_party_service_providers_does_not_apply_justification": "string | null",
-
-        "information_on_any_pending_or_recent_legal_does_not_apply": "boolean",
-        "information_on_any_pending_or_recent_legal_does_not_apply_justification": "string | null",
-
-        "information_on_any_recent_and_or_pending_does_not_apply": "boolean",
-        "information_on_any_recent_and_or_pending_does_not_apply_justification": "string | null"
-      }
-    }
-  }
-}
-```
-
-#### **POST**:
-
-```plaintext
-/api/dealroom/draft-pending/regulatory/company-information/custom-fields
-```
-
-#### **Payload**:
-
-```json
-{
-  "tbllisting_id": "number",
-  "documents": {
-    "documents_1": {
+      // Documents 1
       "tax_identification_number_does_not_apply": "boolean",
       "tax_identification_number_does_not_apply_justification": "string | null",
 
@@ -4011,9 +3959,9 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
       "list_of_beneficial_owners_does_not_apply_justification": "string | null",
 
       "list_of_affiliates_does_not_apply": "boolean",
-      "list_of_affiliates_does_not_apply_justification": "string | null"
-    },
-    "documents_2": {
+      "list_of_affiliates_does_not_apply_justification": "string | null",
+
+      // Documents 2
       "pep_disclosures_does_not_apply": "boolean",
       "pep_disclosures_does_not_apply_justification": "string | null",
 
@@ -4035,6 +3983,62 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
       "information_on_any_recent_and_or_pending_does_not_apply": "boolean",
       "information_on_any_recent_and_or_pending_does_not_apply_justification": "string | null"
     }
+  }
+}
+```
+
+#### **POST**:
+
+```plaintext
+/api/dealroom/draft-pending/regulatory/company-information/custom-fields
+```
+
+#### **Payload**:
+
+```json
+{
+  "tbllisting_id": "number",
+  "documents": {
+    // Documents 1
+    "tax_identification_number_does_not_apply": "boolean",
+    "tax_identification_number_does_not_apply_justification": "string | null",
+
+    "certificate_of_formation_does_not_apply": "boolean",
+    "certificate_of_formation_does_not_apply_justification": "string | null",
+
+    "corporate_resolutions_does_not_apply": "boolean",
+    "corporate_resolutions_does_not_apply_justification": "string | null",
+
+    "partnership_agreement_does_not_apply": "boolean",
+    "partnership_agreement_does_not_apply_justification": "string | null",
+
+    "list_of_beneficial_owners_does_not_apply": "boolean",
+    "list_of_beneficial_owners_does_not_apply_justification": "string | null",
+
+    "list_of_affiliates_does_not_apply": "boolean",
+    "list_of_affiliates_does_not_apply_justification": "string | null",
+
+    // Documents 2
+    "pep_disclosures_does_not_apply": "boolean",
+    "pep_disclosures_does_not_apply_justification": "string | null",
+
+    "aml_policy_statement_does_not_apply": "boolean",
+    "aml_policy_statement_does_not_apply_justification": "string | null",
+
+    "previous_offering_filing_does_not_apply": "boolean",
+    "previous_offering_filing_does_not_apply_justification": "string | null",
+
+    "private_placement_memorandum_does_not_apply": "boolean",
+    "private_placement_memorandum_does_not_apply_justification": "string | null",
+
+    "list_of_material_third_party_service_providers_does_not_apply": "boolean",
+    "list_of_material_third_party_service_providers_does_not_apply_justification": "string | null",
+
+    "information_on_any_pending_or_recent_legal_does_not_apply": "boolean",
+    "information_on_any_pending_or_recent_legal_does_not_apply_justification": "string | null",
+
+    "information_on_any_recent_and_or_pending_does_not_apply": "boolean",
+    "information_on_any_recent_and_or_pending_does_not_apply_justification": "string | null"
   }
 }
 ```
