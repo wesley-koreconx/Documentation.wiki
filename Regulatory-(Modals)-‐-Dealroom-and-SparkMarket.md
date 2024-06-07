@@ -3917,6 +3917,8 @@ _does not have uploads_
 
 ## Company Information (Modal)
 
+HERE!!!!
+
 > !!NOT INTEGRATED YET!!
 
 ### CapTable Overview (Tab)
@@ -4048,7 +4050,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 <details open>
 <summary>Labels and Variables</summary>
 
-**Transfer Agent Section > Company Information > Documents 1**
+**Auditor Section > Company Information > Documents 1**
 URL?
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
@@ -4073,12 +4075,12 @@ _does not have uploads_
 
 ### Documents 2 (Tab)
 
-Same request used in [Company Information](#company-information-modal-2) from "Transfer Agent Section > Company Information > Documents 1"
+Same request used in [Company Information > Documents 1](#documents-1-tab-3) from "Auditor Section > Company Information > Documents 1"
 
 <details open>
 <summary>Labels and Variables</summary>
 
-**Transfer Agent Section > Company Information > Documents 2**
+**Auditor Section > Company Information > Documents 2**
 URL?
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
@@ -4260,18 +4262,18 @@ _does not have uploads_
 
 ## Company Information (Modal)
 
-> !!NOT INTEGRATED YET!!
-
 ### CapTable Overview (Tab)
 
 Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Section > Company Information > CapTable Overview"
 
 ### Documents 1 (Tab)
 
-Same request used in [Company Information](#company-information-modal-2) from "Auditor Section > Company Information > Documents 1"
+Same request used in [Company Information > Documents 1](#documents-1-tab-3) from "Auditor Section > Company Information > Documents 1"<details open>
 
-<details open>
 <summary>Labels and Variables</summary>
+
+**Broker-Dealer Section > Company Information > Documents 1**
+URL?
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4280,8 +4282,14 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label** | **Upload String** | **Observations** | **Regulation** |
-| --------- | ----------------- | ---------------- | -------------- |
+| **Label**                                                                                                               | **Upload String**              | **Observations** | **Regulation**         |
+| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ---------------- | ---------------------- |
+| Tax Identification number of the entity (certified on IRS form W9/W8bene suite)                                         | `ci.tax_identification_number` | -                | **RegA** and **RegCF** |
+| Certificate of Formation/Incorporation/Limited partnership                                                              | `ci.certificate_of_formation`  | -                | **RegA** and **RegCF** |
+| Corporate resolutions/certificate of incumbency/director resolution/minutes                                             | `ci.corporate_resolutions`     | -                | **RegA** and **RegCF** |
+| Partnership agreement/LLC Agreement/Bylaws/ Articles & Memo. of Association                                             | `ci.partnership_agreement`     | -                | **RegA** and **RegCF** |
+| List of Beneficial owners (shareholders) of the firm with 25% or greater ownership, validgovernment-issued IDs for each | `ci.list_of_beneficial_owners` | -                | **RegA** and **RegCF** |
+| List of Affiliates/ organizational chart/ownership structure                                                            | `ci.list_of_affiliates`        | -                | **RegA** and **RegCF** |
 
 _does not have uploads_
 
@@ -4289,10 +4297,13 @@ _does not have uploads_
 
 ### Documents 2 (Tab)
 
-Same request used in [Company Information](#company-information-modal-2) from "Auditor Section > Company Information > Documents 1"
+Same request used in [Company Information > Documents 1](#documents-1-tab-3) from "Auditor Section > Company Information > Documents 1"
 
 <details open>
 <summary>Labels and Variables</summary>
+
+**Broker-Dealer Section > Company Information > Documents 2**
+URL?
 
 | **Label** | **Variable** | **Observations** | **Regulation** |
 | --------- | ------------ | ---------------- | -------------- |
@@ -4301,8 +4312,15 @@ _does not have variables_
 
 **File upload strings** ([Upload Files (Endpoint)](#upload-files-endpoint)):
 
-| **Label** | **Upload String** | **Observations** | **Regulation** |
-| --------- | ----------------- | ---------------- | -------------- |
+| **Label**                                                                                                                 | **Upload String**                                   | **Observations** | **Regulation**         |
+| ------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- | ---------------- | ---------------------- |
+| PEP disclosures - please advise if there are any politically exposed persons affiliated with the company                  | `ci.pep_disclosures`                                | -                | **RegA** and **RegCF** |
+| AML policy statement (if applicable)                                                                                      | `ci.aml_policy_statement`                           | -                | **RegA** and **RegCF** |
+| Previous Offering Filing(s) i.e., Edgar Links (if applicable)                                                             | `ci.previous_offering_filing`                       | -                | **RegA** and **RegCF** |
+| Private Placement Memorandum ("PPM") or equivalents or any other investor marketin gmaterials and Subscriptions Agreement | `ci.private_placement_memorandum`                   | -                | **RegA** and **RegCF** |
+| List of Material Third Party Service Providers; accountant, auditor, legal counsel etc.                                   | `ci.list_of_material_third_party_service_providers` | -                | **RegA** and **RegCF** |
+| Information on any pending or recent legal proceedings/lawsuits that may be uncovered during background check             | `ci.information_on_any_pending_or_recent_legal`     | -                | **RegA** and **RegCF** |
+| Information on ANY recent and/or pending litigation or regulatory (i.e., SEC, CTFC) inquiries or litigation               | `ci.information_on_any_recent_and_or_pending`       | -                | **RegA** and **RegCF** |
 
 _does not have uploads_
 
