@@ -3227,7 +3227,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
     "id": 7,
     "tbllisting_id": "string",
     "details": {
-      "pl_url": "string", // **Important:** data passed by BE, not editable (this data only exists in GET)
+      "private_label_url": "string", // **Important:** data passed by BE, not editable (this data only exists in GET)
       "offering_tier": "string",
       "invest_page_url": "string",
       "has_ssl_certificate": "string",
@@ -3354,7 +3354,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
     "id": "number",
     "tbllisting_id": "number",
     "details": {
-      // "pl_url": "string", // **Important:** data passed by BE, not editable (this data does not exist in the POST)
+      // "private_label_url": "string", // **Important:** data passed by BE, not editable (this data does not exist in the POST)
       "offering_tier": "string",
       "invest_page_url": "string",
       "has_ssl_certificate": "string",
@@ -3537,7 +3537,7 @@ Same request used in [CapTable Overview](#captable-overview-tab) from "Legal Sec
 
 | **Label**                                   | **Variable**                  | **Observations**                                                                                                       | **Regulation**          |
 | ------------------------------------------- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| Private Label URL                           | `pl_url `                     | **Important:** data passed by BE (Backend), not editable (data external to the standard JSON returned by the endpoint) | **RegA+** and **RegCF** |
+| Private Label URL                           | `private_label_url `          | **Important:** data passed by BE (Backend), not editable (data external to the standard JSON returned by the endpoint) | **RegA+** and **RegCF** |
 | What tier is your RegA offering?            | `offering_tier`               | -                                                                                                                      | **RegA+** and **RegCF** |
 | Invest Page URL                             | `invest_page_url `            | -                                                                                                                      | **RegA+** and **RegCF** |
 | Does your URL have an SSL certificate?      | `has_ssl_certificate `        | Options: `SSL_OPTIONS`                                                                                                 | **RegA+** and **RegCF** |
